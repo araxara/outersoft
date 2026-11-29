@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>播放單集</title>
 <meta name="description" content="播放位置、下一集、跳過、縮放、全螢幕和子母畫面。" />
-<meta name="keywords" content="播放, 播放器, 繼續播放, 繼續, 下一集, 跳過, 縮放, 全螢幕, 子母畫面, 字幕" />
+<meta name="keywords" content="播放, 播放器, 繼續播放, 繼續, 下一集, 跳過, 縮放, 全螢幕, 子母畫面, 字幕, 查找缺失文件, 3D" />
 <link rel="stylesheet" href="../shared/style.css" />
 </head>
 <body>
@@ -14,6 +14,9 @@
 <h1>播放單集</h1>
 <h2>從哪裡繼續</h2>
 <p>單集會從你停下的位置開始播放。播放位置每分鐘儲存一次，在你暫停或關閉時也會儲存，因此你可以在另一部裝置上接著看。播放到結尾，或跳到結尾後按下播放，會將其標示為已觀看，並繼續播放該節目的下一集未觀看單集。</p>
+<h2>略過片頭和下一集</h2>
+<p>播放一集的片頭時，畫面右下角會出現<span class="ui">略過片頭</span>，跳到正片開始處。播放片尾時，<span class="ui">下一集</span>會播放該劇下一集未看的劇集，就像播放到結尾時一樣。在 Apple TV 上，按鈕已處於選取狀態，按一下即可。在劇集的最後一集，顯示的是<span class="ui">跳到結尾</span>，結束本集。</p>
+<p>某一季的某集第一次播放時，伺服器會將其與下一集比較，找出這一季的片頭和片尾，然後在這一季的其他集中找到它們。第一次時，按鈕會在片頭開始幾秒後出現；之後，一集開始就會出現。片頭或片尾與這一季其他集不同的劇集沒有按鈕。</p>
 <h2>控制項目</h2>
 <table>
 <tr><th>操作</th><th>Mac</th><th>iPad 和 iPhone</th><th>Apple TV</th></tr>
@@ -25,10 +28,14 @@
 <p>在 Mac 上，每一集都會在各自的視窗中播放，其標題列會隨控制項目一起淡出。Mac、iPad 和 iPhone 支援子母畫面。播放單集時螢幕會保持開啟。</p>
 <h2>影片品質</h2>
 <p>較小的尺寸在慢速連線下使用較少的數據。存有資料庫的 Mac 會在你觀看時製作。</p>
-<p><span class="ui">原始</span> · <span class="ui">自動</span> · <span class="ui">HD</span> · <span class="ui">SD</span></p>
+<p><span class="ui">原始</span> · <span class="ui">自動</span> · <span class="ui">HD</span> · <span class="ui">SD</span> · <span class="ui">低</span></p>
+<h2>以 3D 觀看</h2>
+<p>在 Mac、iPad、iPhone 和 Apple TV 上以及在 Safari 中，劇集可以以 3D 播放，3D 畫面由伺服器在串流時產生。播放器中的「<span class="ui">觀看3D版</span>」按鈕可在目前位置開啟或關閉 3D，之後的劇集也會以同樣方式播放。</p>
+<p>在「<span class="ui">3D 設定</span>」中，「<span class="ui">觀看</span>」決定你的觀看方式：戴彩色眼鏡（<span class="ui">紅/青眼鏡</span>、<span class="ui">紅/藍眼鏡</span>、<span class="ui">綠/洋紅眼鏡</span> 或 <span class="ui">琥珀/藍眼鏡</span>），或不戴眼鏡：<span class="ui">左右並排，交叉眼</span>，即鬥雞眼直到兩幅畫面重合；或 <span class="ui">左右並排，平行眼</span>，即像望向遠方一樣穿過螢幕看。<span class="ui">深度</span>、<span class="ui">螢幕</span>、<span class="ui">字幕</span> 和 <span class="ui">品質</span> 的作用與 Apple Vision Pro 上相同。</p>
 <h2>如果播放中斷</h2>
 <p>如果影片資料有幾秒鐘沒有送達，播放器會在相同位置重新載入影片，並自動重試失敗的影片。</p>
+<h2>如果找不到該文件</h2>
+<p>如果某一集的劇集檔案已被移動、重新命名或刪除，在 Mac 上使用媒體庫播放時會顯示此資訊並提供<span class="ui">定位…</span> ：選擇該檔案後，電視應用程式的媒體庫將在所有裝置上使用該檔案。如果該劇集的其他劇集也找不到其文件，而您選擇的資料夾中包含同名文件，則會提示您也可以使用這些文件。其他裝置和瀏覽器會提示 Mac 找不到該檔案：請在 Mac 上使用媒體庫播放該劇集以尋找該檔案。</p>
 <div class="see"><h3>另請參閱</h3><ul><li><a href="show-page.html">節目頁面和演員</a></li><li><a href="apple-tv.html">Apple TV</a></li></ul></div>
-<script src="../shared/langnav.js"></script>
 </body>
 </html>

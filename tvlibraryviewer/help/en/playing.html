@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Play episodes</title>
 <meta name="description" content="Resume points, the next episode, skipping, zoom, full screen and Picture in Picture." />
-<meta name="keywords" content="play, player, resume, continue, next episode, skip, zoom, full screen, picture in picture, subtitles" />
+<meta name="keywords" content="play, player, resume, continue, next episode, skip, skip intro, intro, opening titles, end credits, zoom, full screen, picture in picture, subtitles, missing file, locate, 3D, anaglyph, glasses, cross-eyed, parallel, side by side" />
 <link rel="stylesheet" href="../shared/style.css" />
 </head>
 <body>
@@ -16,6 +16,15 @@
 <p>An episode starts where you stopped. The place is saved every minute and when you pause or close
 it, so you can carry on on another device. Playing to the end, or skipping to the end and pressing
 Play, marks it watched and goes on to the show's next unwatched episode.</p>
+<h2>Skip Intro and Next Episode</h2>
+<p>During an episode's opening titles, <span class="ui">Skip Intro</span> appears at the bottom right of the picture
+and jumps to where the episode begins. During the end credits, <span class="ui">Next Episode</span> plays the show's
+next unwatched episode, as reaching the end does; on a show's last episode it's <span class="ui">Skip to End</span>,
+which finishes the episode. On the Apple TV the button has the focus, so one click skips.</p>
+<p>The server finds a season's intro and credits the first time one of its episodes plays, by
+comparing it with the next episode, and then finds them in the season's other episodes. The first
+time, the button appears a few seconds into the intro; after that, as soon as the episode starts.
+An episode whose opening titles or end credits aren't like the rest of its season's has no button.</p>
 <h2>Controls</h2>
 <table>
 <tr><th>To</th><th>Mac</th><th>iPad and iPhone</th><th>Apple TV</th></tr>
@@ -28,11 +37,26 @@ Play, marks it watched and goes on to the show's next unwatched episode.</p>
 iPad and iPhone have Picture in Picture. The screen stays on while an episode plays.</p>
 <h2>Video Quality</h2>
 <p>A smaller size uses less data on a slow connection. The Mac with the library makes it as you watch.</p>
-<p><span class="ui">Original</span> · <span class="ui">Automatic</span> · <span class="ui">HD</span> · <span class="ui">SD</span></p>
+<p><span class="ui">Original</span> · <span class="ui">Automatic</span> · <span class="ui">HD</span> · <span class="ui">SD</span> · <span class="ui">Low</span></p>
+<h2>Watch in 3D</h2>
+<p>On a Mac, iPad, iPhone and Apple TV, and in Safari, an episode can play in 3D, made by the server
+as it streams. The <span class="ui">Watch in 3D</span> button in the player turns it on or off where you are, and the
+next episodes play the same way.</p>
+<p>In <span class="ui">3D Settings</span>, <span class="ui">Viewing</span> is how you see it: with colored glasses
+(<span class="ui">Red/Cyan Glasses</span>, <span class="ui">Red/Blue Glasses</span>, <span class="ui">Green/Magenta Glasses</span> or
+<span class="ui">Amber/Blue Glasses</span>), or without glasses: <span class="ui">Side by Side, Cross-Eyed</span>, crossing your eyes
+until the two pictures meet, or <span class="ui">Side by Side, Parallel</span>, looking through the screen into the
+distance. <span class="ui">Depth</span>, <span class="ui">Screen</span>, <span class="ui">Subtitles</span> and <span class="ui">Quality</span> work as on Apple
+Vision Pro.</p>
 <h2>If it stops</h2>
 <p>If the video stops arriving for a few seconds, the player loads it afresh at the same place, and
 tries a failed video again by itself.</p>
+<h2>If its file can't be found</h2>
+<p>If an episode's file has been moved, renamed or deleted, playing it on the Mac with the library
+says so and offers <span class="ui">Locate…</span>: choose the file, and the TV app's library uses it from then on,
+on every device. If other episodes of the show can't find their files either, and the folder you chose
+has files with their names, it offers to use those too. Other devices and the browser say the Mac
+can't find the file: play the episode on the Mac with the library to locate it.</p>
 <div class="see"><h3>See also</h3><ul><li><a href="show-page.html">The show page and cast</a></li><li><a href="apple-tv.html">Apple TV</a></li></ul></div>
-<script src="../shared/langnav.js"></script>
 </body>
 </html>

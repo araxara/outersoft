@@ -42,8 +42,17 @@
     <p class="lead">What's new in each version, from the latest all the way back to the first. The Mac
     app updates itself; your other devices update through TestFlight.</p>
 
-    <h2>Version 1.8 <span class="when">November 27, 2026 · build 169</span></h2>
+    <h2>Version 1.8 <span class="when">November 28, 2026 · build 171</span></h2>
     <ul>
+      <li><b>Low</b>, a new video size below SD (360p, about 260 kbit/s with the sound), for a
+        connection too slow for SD. Choose it in Video Quality on the Mac, iPad, iPhone, Apple TV and
+        Vision Pro, or in the web client's size menu; Automatic now goes down to it too.</li>
+      <li>The server shows a notification when its video encoder stops working, so it can't make the
+        smaller sizes or 3D, and says that restarting the computer fixes it.</li>
+      <li>Web client: when a smaller size or 3D can't be made, the player says so over the picture
+        (and why, when it's the server's video encoder) and goes on with the original, rather than
+        staying on Original without a word. The size menu marks the smaller sizes "not available
+        now"; choosing one again tries afresh.</li>
       <li>Every app opens on the view and genre you chose last, after a relaunch or an update too
         (the iPad, iPhone and Vision Pro always opened on Recently Added, and the Apple TV on Recently
         Watched with all genres). The first time, each opens on Recently Watched, first in the list.</li>

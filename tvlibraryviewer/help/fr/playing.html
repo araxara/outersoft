@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Lire des épisodes</title>
 <meta name="description" content="Points de reprise, épisode suivant, saut, zoom, plein écran et Image dans l’image." />
-<meta name="keywords" content="lire, lecteur, reprendre, continuer, épisode suivant, avancer, zoom, plein écran, image dans l’image, sous-titres" />
+<meta name="keywords" content="lire, lecteur, reprendre, continuer, épisode suivant, avancer, zoom, plein écran, image dans l’image, sous-titres, fichier manquant, localiser, 3D" />
 <link rel="stylesheet" href="../shared/style.css" />
 </head>
 <body>
@@ -16,6 +16,9 @@
 <p>Un épisode démarre là où vous vous êtes arrêté. La position est enregistrée chaque minute et lorsque vous mettez en pause ou fermez
 la fenêtre : vous pouvez donc continuer sur un autre appareil. Lire jusqu’à la fin, ou aller à la fin et appuyer sur
 Lire, marque l’épisode comme vu et passe au prochain épisode non vu de la série.</p>
+<h2>Passer l’intro et Épisode suivant</h2>
+<p>Pendant le générique de début d’un épisode, <span class="ui">Passer l’intro</span> apparaît en bas à droite de l’image et passe directement au début de l’épisode. Pendant le générique de fin, <span class="ui">Épisode suivant</span> lit le prochain épisode non vu de la série, comme à la fin de l’épisode. Sur l’Apple TV, le bouton a le focus : un clic suffit. Au dernier épisode d’une série, c’est <span class="ui">Aller à la fin</span> qui apparaît, et termine l’épisode.</p>
+<p>Le serveur trouve le générique de début et celui de fin d’une saison la première fois qu’un de ses épisodes est lu, en le comparant à l’épisode suivant, puis les trouve dans les autres épisodes de la saison. La première fois, le bouton apparaît quelques secondes après le début du générique ; ensuite, dès le début de l’épisode. Un épisode dont les génériques ne ressemblent pas à ceux du reste de la saison n’a pas de bouton.</p>
 <h2>Commandes</h2>
 <table>
 <tr><th>Pour</th><th>Mac</th><th>iPad et iPhone</th><th>Apple TV</th></tr>
@@ -28,11 +31,15 @@ Lire, marque l’épisode comme vu et passe au prochain épisode non vu de la s�
 l’iPad et l’iPhone proposent Image dans l’image. L’écran reste allumé pendant la lecture d’un épisode.</p>
 <h2>Qualité vidéo</h2>
 <p>Une taille réduite consomme moins de données sur une connexion lente. Le Mac qui héberge la bibliothèque la crée pendant que vous regardez.</p>
-<p><span class="ui">Original</span> · <span class="ui">Automatique</span> · <span class="ui">HD</span> · <span class="ui">SD</span></p>
+<p><span class="ui">Original</span> · <span class="ui">Automatique</span> · <span class="ui">HD</span> · <span class="ui">SD</span> · <span class="ui">Basse</span></p>
+<h2>Regarder en 3D</h2>
+<p>Sur Mac, iPad, iPhone et Apple TV, ainsi que dans Safari, un épisode peut être lu en 3D, créée par le serveur pendant la diffusion. Le bouton <span class="ui">Regardez en 3D</span> du lecteur l’active ou la désactive là où vous en êtes, et les épisodes suivants sont lus de la même façon.</p>
+<p>Dans <span class="ui">Paramètres 3D</span>, <span class="ui">Visionnage</span> indique comment vous la voyez : avec des lunettes colorées (<span class="ui">Lunettes rouge/cyan</span>, <span class="ui">Lunettes rouge/bleu</span>, <span class="ui">Lunettes vert/magenta</span> ou <span class="ui">Lunettes ambre/bleu</span>), ou sans lunettes : <span class="ui">Côte à côte, vision croisée</span>, en croisant les yeux jusqu’à ce que les deux images se rejoignent, ou <span class="ui">Côte à côte, vision parallèle</span>, en regardant à travers l’écran, au loin. <span class="ui">Profondeur</span>, <span class="ui">Écran</span>, <span class="ui">Sous-titres</span> et <span class="ui">Qualité</span> fonctionnent comme sur Apple Vision Pro.</p>
 <h2>En cas d’interruption</h2>
 <p>Si la vidéo cesse d’arriver pendant quelques secondes, le lecteur la recharge au même endroit, et
 réessaie de lui-même une vidéo qui a échoué.</p>
+<h2>Si son fichier est introuvable</h2>
+<p>Si le fichier d'un épisode a été déplacé, renommé ou supprimé, sa lecture sur Mac avec la bibliothèque vous en informe et vous propose <span class="ui">Localiser…</span> : sélectionnez le fichier, et la bibliothèque de l'application TV l'utilisera ensuite sur tous vos appareils. Si d'autres épisodes de la série ne trouvent pas non plus leurs fichiers, et que le dossier sélectionné contient des fichiers portant ces noms, l'application vous propose également de les utiliser. Si d'autres appareils et votre navigateur indiquent que le Mac ne trouve pas le fichier, lancez la lecture de l'épisode sur Mac avec la bibliothèque pour le localiser.</p>
 <div class="see"><h3>Voir aussi</h3><ul><li><a href="show-page.html">La page de la série et sa distribution</a></li><li><a href="apple-tv.html">Apple TV</a></li></ul></div>
-<script src="../shared/langnav.js"></script>
 </body>
 </html>

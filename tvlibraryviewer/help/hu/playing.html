@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Epizódok lejátszása</title>
 <meta name="description" content="Folytatási pontok, a következő epizód, ugrás, nagyítás, teljes képernyő és Kép a képben." />
-<meta name="keywords" content="lejátszás, lejátszó, folytatás, következő epizód, ugrás, nagyítás, teljes képernyő, kép a képben, feliratok, TV Library Viewer" />
+<meta name="keywords" content="lejátszás, lejátszó, folytatás, következő epizód, ugrás, nagyítás, teljes képernyő, kép a képben, feliratok, TV Library Viewer, hiányzó fájl, keresse meg, 3D" />
 <link rel="stylesheet" href="../shared/style.css" />
 </head>
 <body>
@@ -16,6 +16,9 @@
 <p>Az epizód ott indul, ahol abbahagyta. A pozíciót percenként menti, valamint amikor szünetelteti vagy bezárja,
 így egy másik eszközön folytathatja. Ha a végéig nézi, vagy a végére ugrik és megnyomja a
 Lejátszást, megnézettként jelöli, és továbblép a sorozat következő meg nem nézett epizódjára.</p>
+<h2>Bevezető kihagyása és Következő rész</h2>
+<p>Egy rész főcíme alatt a kép jobb alsó sarkában megjelenik a <span class="ui">Bevezető kihagyása</span> gomb, amely oda ugrik, ahol a rész kezdődik. A stáblista alatt a <span class="ui">Következő rész</span> lejátssza a sorozat következő, még nem látott részét, ahogy a rész végén is történik. Az Apple TV-n a gomb eleve ki van jelölve, így egy kattintás elég. Egy sorozat utolsó részénél helyette <span class="ui">Ugrás a végére</span> jelenik meg, amely befejezi a részt.</p>
+<p>A szerver akkor találja meg egy évad főcímét és stáblistáját, amikor az egyik része először lejátszódik: összeveti a következő résszel, majd megkeresi őket az évad többi részében. Első alkalommal a gomb néhány másodperccel a főcím kezdete után jelenik meg, utána rögtön a rész elején. Annál a résznél, amelynek a főcíme vagy stáblistája nem olyan, mint az évad többi részéé, nincs gomb.</p>
 <h2>Vezérlők</h2>
 <table>
 <tr><th>Művelet</th><th>Mac</th><th>iPad és iPhone</th><th>Apple TV</th></tr>
@@ -28,11 +31,15 @@ Lejátszást, megnézettként jelöli, és továbblép a sorozat következő meg
 iPaden és iPhone-on van Kép a képben. Lejátszás közben a képernyő bekapcsolva marad.</p>
 <h2>Videóminőség</h2>
 <p>A kisebb méret lassú kapcsolaton kevesebb adatot használ. A könyvtárat tároló Mac nézés közben készíti el.</p>
-<p><span class="ui">Eredeti</span> · <span class="ui">Automatikus</span> · <span class="ui">HD</span> · <span class="ui">SD</span></p>
+<p><span class="ui">Eredeti</span> · <span class="ui">Automatikus</span> · <span class="ui">HD</span> · <span class="ui">SD</span> · <span class="ui">Alacsony</span></p>
+<h2>Megtekintés 3D-ben</h2>
+<p>Macen, iPaden, iPhone-on és Apple TV-n, valamint a Safariban egy epizód 3D-ben is lejátszható, amelyet a szerver a streamelés közben készít. A lejátszó <span class="ui">Nézd 3D-ben</span> gombja ott kapcsolja be vagy ki a 3D-t, ahol éppen tartasz, és a következő epizódok ugyanígy játszódnak le.</p>
+<p>A(z) <span class="ui">3D beállítások</span> részben a(z) <span class="ui">Megtekintés</span> adja meg, hogyan látod: színes szemüveggel (<span class="ui">Piros-cián szemüveg</span>, <span class="ui">Piros-kék szemüveg</span>, <span class="ui">Zöld-bíbor szemüveg</span> vagy <span class="ui">Borostyán-kék szemüveg</span>) vagy szemüveg nélkül: <span class="ui">Egymás mellett, keresztezett nézés</span>, amikor kancsalítasz, amíg a két kép össze nem ér, vagy <span class="ui">Egymás mellett, párhuzamos nézés</span>, amikor a képernyőn át a távolba nézel. A(z) <span class="ui">Mélység</span>, <span class="ui">Képernyő</span>, <span class="ui">Feliratok</span> és <span class="ui">Minőség</span> úgy működik, mint az Apple Vision Prón.</p>
 <h2>Ha megáll</h2>
 <p>Ha a videó néhány másodpercig nem érkezik, a lejátszó ugyanazon a ponton újratölti, és
 a sikertelen videót magától újrapróbálja.</p>
+<h2>Ha a fájl nem található</h2>
+<p>Ha egy epizód fájlját áthelyezték, átnevezték vagy törölték, akkor a Mac gépen a könyvtárral történő lejátszáskor a rendszer ezt jelzi, és felajánlja <span class="ui">Fájl keresése…</span> : válassza ki a fájlt, és a TV-alkalmazás könyvtára ettől kezdve minden eszközön azt fogja használni. Ha a műsor más epizódjai sem találják a fájljaikat, és a kiválasztott mappában vannak a nevükkel rendelkező fájlok, akkor azok használatát is felajánlja. Más eszközök és a böngésző azt jelzi, hogy a Mac nem találja a fájlt: játssza le az epizódot a Mac gépen a könyvtárral a megkereséséhez.</p>
 <div class="see"><h3>Lásd még</h3><ul><li><a href="show-page.html">A sorozat oldala és szereplői</a></li><li><a href="apple-tv.html">Apple TV</a></li></ul></div>
-<script src="../shared/langnav.js"></script>
 </body>
 </html>

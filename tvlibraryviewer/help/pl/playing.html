@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Odtwarzanie odcinków</title>
 <meta name="description" content="Miejsca wznowienia, następny odcinek, przeskakiwanie, powiększenie, pełny ekran i Obraz w obrazie." />
-<meta name="keywords" content="odtwórz, odtwarzacz, wznów, kontynuuj, następny odcinek, przeskocz, powiększ, pełny ekran, obraz w obrazie, napisy" />
+<meta name="keywords" content="odtwórz, odtwarzacz, wznów, kontynuuj, następny odcinek, przeskocz, powiększ, pełny ekran, obraz w obrazie, napisy, brakujący plik, zlokalizuj, 3D" />
 <link rel="stylesheet" href="../shared/style.css" />
 </head>
 <body>
@@ -16,6 +16,9 @@
 <p>Odcinek zaczyna się tam, gdzie skończyłeś. Miejsce jest zapisywane co minutę oraz przy wstrzymaniu lub zamknięciu,
 więc możesz kontynuować na innym urządzeniu. Odtworzenie do końca albo przeskoczenie na koniec i naciśnięcie
 Odtwórz oznacza odcinek jako obejrzany i przechodzi do następnego nieobejrzanego odcinka serialu.</p>
+<h2>Pomiń czołówkę i Następny odcinek</h2>
+<p>Podczas czołówki odcinka w prawym dolnym rogu obrazu pojawia się przycisk <span class="ui">Pomiń czołówkę</span>, który przeskakuje do miejsca, w którym zaczyna się odcinek. Podczas napisów końcowych <span class="ui">Następny odcinek</span> odtwarza następny nieobejrzany odcinek serialu, tak jak po dojściu do końca. Na Apple TV przycisk jest od razu zaznaczony, więc wystarczy jedno kliknięcie. W ostatnim odcinku serialu pojawia się zamiast tego <span class="ui">Przejdź do końca</span>, który kończy odcinek.</p>
+<p>Serwer znajduje czołówkę i napisy końcowe sezonu przy pierwszym odtworzeniu któregoś z jego odcinków, porównując go z następnym odcinkiem, a potem znajduje je w pozostałych odcinkach sezonu. Za pierwszym razem przycisk pojawia się kilka sekund po rozpoczęciu czołówki, później od razu na początku odcinka. Odcinek, którego czołówka lub napisy końcowe są inne niż w reszcie sezonu, nie ma przycisku.</p>
 <h2>Sterowanie</h2>
 <table>
 <tr><th>Czynność</th><th>Mac</th><th>iPad i iPhone</th><th>Apple TV</th></tr>
@@ -28,11 +31,15 @@ Odtwórz oznacza odcinek jako obejrzany i przechodzi do następnego nieobejrzane
 iPad i iPhone obsługują Obraz w obrazie. Ekran pozostaje włączony podczas odtwarzania odcinka.</p>
 <h2>Jakość wideo</h2>
 <p>Mniejszy rozmiar zużywa mniej danych przy wolnym połączeniu. Mac z biblioteką tworzy go podczas oglądania.</p>
-<p><span class="ui">Oryginalna</span> · <span class="ui">Automatycznie</span> · <span class="ui">HD</span> · <span class="ui">SD</span></p>
+<p><span class="ui">Oryginalna</span> · <span class="ui">Automatycznie</span> · <span class="ui">HD</span> · <span class="ui">SD</span> · <span class="ui">Niska</span></p>
+<h2>Oglądaj w 3D</h2>
+<p>Na Macu, iPadzie, iPhonie i Apple TV oraz w Safari odcinek może być odtwarzany w 3D, tworzonym przez serwer podczas strumieniowania. Przycisk <span class="ui">Oglądaj w 3D</span> w odtwarzaczu włącza lub wyłącza 3D w miejscu, w którym jesteś, a kolejne odcinki są odtwarzane tak samo.</p>
+<p>W <span class="ui">Ustawienia 3D</span> opcja <span class="ui">Oglądanie</span> określa, jak to widzisz: w kolorowych okularach (<span class="ui">Okulary czerwono-cyjanowe</span>, <span class="ui">Okulary czerwono-niebieskie</span>, <span class="ui">Okulary zielono-purpurowe</span> lub <span class="ui">Okulary bursztynowo-niebieskie</span>) albo bez okularów: <span class="ui">Obok siebie, metoda zezowa</span>, zezując, aż dwa obrazy się połączą, lub <span class="ui">Obok siebie, metoda równoległa</span>, patrząc przez ekran w dal. <span class="ui">Głębokość</span>, <span class="ui">Ekran</span>, <span class="ui">Napisy</span> i <span class="ui">Jakość</span> działają jak na Apple Vision Pro.</p>
 <h2>Jeśli odtwarzanie się zatrzyma</h2>
 <p>Jeśli wideo przestanie docierać na kilka sekund, odtwarzacz wczyta je ponownie w tym samym miejscu i
 sam ponowi próbę odtworzenia wideo, które się nie powiodło.</p>
+<h2>Jeśli nie można znaleźć pliku</h2>
+<p>Jeśli plik odcinka został przeniesiony, zmieniony lub usunięty, odtwarzanie go na komputerze Mac z biblioteką informuje o tym i oferuje <span class="ui">Znajdź plik…</span> : wybierz plik, a biblioteka aplikacji TV będzie go odtąd używać na każdym urządzeniu. Jeśli inne odcinki programu również nie mogą znaleźć swoich plików, a wybrany folder zawiera pliki o tych samych nazwach, aplikacja zaproponuje ich użycie. Inne urządzenia i przeglądarka informują, że komputer Mac nie może znaleźć pliku: odtwórz odcinek na komputerze Mac z biblioteką, aby go zlokalizować.</p>
 <div class="see"><h3>Zobacz także</h3><ul><li><a href="show-page.html">Strona serialu i obsada</a></li><li><a href="apple-tv.html">Apple TV</a></li></ul></div>
-<script src="../shared/langnav.js"></script>
 </body>
 </html>

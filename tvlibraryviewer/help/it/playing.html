@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Riprodurre gli episodi</title>
 <meta name="description" content="Punti di ripresa, l’episodio successivo, salti, zoom, tutto schermo e Picture in Picture." />
-<meta name="keywords" content="riproduci, player, riprendi, continua, episodio successivo, salta, zoom, tutto schermo, picture in picture, sottotitoli" />
+<meta name="keywords" content="riproduci, player, riprendi, continua, episodio successivo, salta, zoom, tutto schermo, picture in picture, sottotitoli, file mancante, individuare, 3D" />
 <link rel="stylesheet" href="../shared/style.css" />
 </head>
 <body>
@@ -16,6 +16,9 @@
 <p>Un episodio parte da dove ti eri fermato. La posizione viene salvata ogni minuto e quando metti in pausa o chiudi,
 così puoi continuare su un altro dispositivo. Guardarlo fino alla fine, o saltare alla fine e premere
 Riproduci, lo segna come visto e passa al prossimo episodio non visto della serie.</p>
+<h2>Salta intro ed Episodio successivo</h2>
+<p>Durante la sigla iniziale di un episodio, <span class="ui">Salta intro</span> compare in basso a destra nell’immagine e salta al punto in cui inizia l’episodio. Durante i titoli di coda, <span class="ui">Episodio successivo</span> riproduce il prossimo episodio non visto della serie, come quando si arriva alla fine. Su Apple TV il pulsante è già selezionato: basta un clic. Nell’ultimo episodio di una serie appare invece <span class="ui">Salta alla fine</span>, che termina l’episodio.</p>
+<p>Il server trova la sigla e i titoli di coda di una stagione la prima volta che ne viene riprodotto un episodio, confrontandolo con l’episodio successivo, e poi li trova negli altri episodi della stagione. La prima volta il pulsante compare qualche secondo dopo l’inizio della sigla; in seguito, appena inizia l’episodio. Un episodio con sigla o titoli di coda diversi dal resto della stagione non ha il pulsante.</p>
 <h2>Controlli</h2>
 <table>
 <tr><th>Per</th><th>Mac</th><th>iPad e iPhone</th><th>Apple TV</th></tr>
@@ -28,11 +31,15 @@ Riproduci, lo segna come visto e passa al prossimo episodio non visto della seri
 iPad e iPhone supportano Picture in Picture. Lo schermo resta acceso durante la riproduzione di un episodio.</p>
 <h2>Qualità video</h2>
 <p>Una dimensione ridotta usa meno dati con una connessione lenta. Il Mac con la libreria la crea mentre guardi.</p>
-<p><span class="ui">Originale</span> · <span class="ui">Automatico</span> · <span class="ui">HD</span> · <span class="ui">SD</span></p>
+<p><span class="ui">Originale</span> · <span class="ui">Automatico</span> · <span class="ui">HD</span> · <span class="ui">SD</span> · <span class="ui">Bassa</span></p>
+<h2>Guarda in 3D</h2>
+<p>Su Mac, iPad, iPhone e Apple TV, e in Safari, un episodio può essere riprodotto in 3D, creato dal server durante lo streaming. Il pulsante <span class="ui">Guarda in 3D</span> nel player lo attiva o disattiva dal punto in cui sei, e gli episodi successivi vengono riprodotti allo stesso modo.</p>
+<p>In <span class="ui">Impostazioni 3D</span>, <span class="ui">Visione</span> indica come lo vedi: con occhiali colorati (<span class="ui">Occhiali rosso/ciano</span>, <span class="ui">Occhiali rosso/blu</span>, <span class="ui">Occhiali verde/magenta</span> o <span class="ui">Occhiali ambra/blu</span>) oppure senza occhiali: <span class="ui">Affiancate, visione incrociata</span>, incrociando gli occhi finché le due immagini si uniscono, oppure <span class="ui">Affiancate, visione parallela</span>, guardando attraverso lo schermo in lontananza. <span class="ui">Profondità</span>, <span class="ui">Schermo</span>, <span class="ui">Sottotitoli</span> e <span class="ui">Qualità</span> funzionano come su Apple Vision Pro.</p>
 <h2>Se si interrompe</h2>
 <p>Se il video smette di arrivare per qualche secondo, il player lo ricarica dallo stesso punto, e
 riprova da solo un video che non è riuscito a caricare.</p>
+<h2>Se il file non viene trovato</h2>
+<p>Se il file di un episodio è stato spostato, rinominato o eliminato, la riproduzione sul Mac con la libreria lo segnala e propone <span class="ui">Trova…</span> : seleziona il file e la libreria dell'app TV lo utilizzerà da quel momento in poi, su tutti i dispositivi. Se anche altri episodi della serie non riescono a trovare i propri file e la cartella selezionata contiene file con i relativi nomi, viene offerta la possibilità di utilizzare anche quelli. Altri dispositivi e il browser segnalano che il Mac non riesce a trovare il file: riproduci l'episodio sul Mac con la libreria per individuarlo.</p>
 <div class="see"><h3>Vedi anche</h3><ul><li><a href="show-page.html">La pagina della serie e il cast</a></li><li><a href="apple-tv.html">Apple TV</a></li></ul></div>
-<script src="../shared/langnav.js"></script>
 </body>
 </html>

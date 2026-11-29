@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Afspil afsnit</title>
 <meta name="description" content="Genoptagelsespunkter, det næste afsnit, spring, zoom, fuld skærm og billede-i-billede." />
-<meta name="keywords" content="afspil, afspiller, genoptag, fortsæt, næste afsnit, spring, zoom, fuld skærm, billede-i-billede, undertekster" />
+<meta name="keywords" content="afspil, afspiller, genoptag, fortsæt, næste afsnit, spring, zoom, fuld skærm, billede-i-billede, undertekster, manglende fil, find, 3D" />
 <link rel="stylesheet" href="../shared/style.css" />
 </head>
 <body>
@@ -16,6 +16,9 @@
 <p>Et afsnit starter, hvor du stoppede. Stedet gemmes hvert minut, og når du sætter på pause eller lukker
 det, så du kan fortsætte på en anden enhed. Hvis du afspiller til slutningen, eller springer til slutningen og trykker på
 Afspil, markeres afsnittet som set, og seriens næste usete afsnit afspilles.</p>
+<h2>Spring intro over og Næste afsnit</h2>
+<p>Under et afsnits fortekster vises <span class="ui">Spring intro over</span> nederst til højre i billedet og springer til der, hvor afsnittet begynder. Under rulleteksterne afspiller <span class="ui">Næste afsnit</span> seriens næste usete afsnit, ligesom når afsnittet slutter. På Apple TV har knappen fokus, så ét klik er nok. I seriens sidste afsnit er det i stedet <span class="ui">Spring til slutningen</span>, som afslutter afsnittet.</p>
+<p>Serveren finder en sæsons intro og rulletekster første gang et af dens afsnit afspilles, ved at sammenligne det med næste afsnit, og finder dem derefter i sæsonens øvrige afsnit. Første gang vises knappen et par sekunder inde i introen, derefter så snart afsnittet starter. Et afsnit, hvis fortekster eller rulletekster ikke ligner resten af sæsonens, har ingen knap.</p>
 <h2>Betjening</h2>
 <table>
 <tr><th>For at</th><th>Mac</th><th>iPad og iPhone</th><th>Apple TV</th></tr>
@@ -28,11 +31,15 @@ Afspil, markeres afsnittet som set, og seriens næste usete afsnit afspilles.</p
 iPad og iPhone har billede-i-billede. Skærmen forbliver tændt, mens et afsnit afspilles.</p>
 <h2>Videokvalitet</h2>
 <p>En mindre størrelse bruger mindre data på en langsom forbindelse. Mac'en med biblioteket laver den, mens du ser.</p>
-<p><span class="ui">Original</span> · <span class="ui">Automatisk</span> · <span class="ui">HD</span> · <span class="ui">SD</span></p>
+<p><span class="ui">Original</span> · <span class="ui">Automatisk</span> · <span class="ui">HD</span> · <span class="ui">SD</span> · <span class="ui">Lav</span></p>
+<h2>Se i 3D</h2>
+<p>På Mac, iPad, iPhone og Apple TV samt i Safari kan en episode afspilles i 3D, som serveren laver, mens den streames. Knappen <span class="ui">Se i 3D</span> i afspilleren slår 3D til eller fra, hvor du er, og de næste episoder afspilles på samme måde.</p>
+<p>I <span class="ui">3D-indstillinger</span> angiver <span class="ui">Visning</span>, hvordan du ser det: med farvede briller (<span class="ui">Rød/cyan-briller</span>, <span class="ui">Rød/blå-briller</span>, <span class="ui">Grøn/magenta-briller</span> eller <span class="ui">Rav/blå-briller</span>) eller uden briller: <span class="ui">Side om side, krydsende blik</span>, hvor du krydser øjnene, til de to billeder mødes, eller <span class="ui">Side om side, parallelt blik</span>, hvor du kigger gennem skærmen ud i det fjerne. <span class="ui">Dybde</span>, <span class="ui">Skærm</span>, <span class="ui">Undertekster</span> og <span class="ui">Kvalitet</span> virker som på Apple Vision Pro.</p>
 <h2>Hvis afspilningen stopper</h2>
 <p>Hvis videoen holder op med at komme frem i nogle sekunder, indlæser afspilleren den igen på samme sted og
 prøver selv igen med en video, der ikke kunne afspilles.</p>
+<h2>Hvis filen ikke kan findes</h2>
+<p>Hvis en episodes fil er blevet flyttet, omdøbt eller slettet, angiver afspilningen på Mac'en med biblioteket det og tilbyder <span class="ui">Find fil…</span> : vælg filen, og tv-appens bibliotek bruger den fra da af på alle enheder. Hvis andre episoder af serien heller ikke kan finde deres filer, og den valgte mappe indeholder filer med deres navne, tilbyder den også at bruge dem. Andre enheder og browseren siger, at Mac'en ikke kan finde filen: afspil episoden på Mac'en med biblioteket for at finde den.</p>
 <div class="see"><h3>Se også</h3><ul><li><a href="show-page.html">Seriesiden og de medvirkende</a></li><li><a href="apple-tv.html">Apple TV</a></li></ul></div>
-<script src="../shared/langnav.js"></script>
 </body>
 </html>

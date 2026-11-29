@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Spela upp avsnitt</title>
 <meta name="description" content="Återupptagningspunkter, nästa avsnitt, hoppa, zooma, helskärm och bild-i-bild." />
-<meta name="keywords" content="spela upp, spelare, återuppta, fortsätt, nästa avsnitt, hoppa, zooma, helskärm, bild-i-bild, undertexter" />
+<meta name="keywords" content="spela upp, spelare, återuppta, fortsätt, nästa avsnitt, hoppa, zooma, helskärm, bild-i-bild, undertexter, saknad fil, leta reda på, 3D" />
 <link rel="stylesheet" href="../shared/style.css" />
 </head>
 <body>
@@ -16,6 +16,9 @@
 <p>Ett avsnitt börjar där du slutade. Positionen sparas varje minut och när du pausar eller stänger
 det, så att du kan fortsätta på en annan enhet. Om du spelar till slutet, eller hoppar till slutet och trycker på
 Spela, markeras avsnittet som sett och seriens nästa osedda avsnitt spelas.</p>
+<h2>Hoppa över intro och Nästa avsnitt</h2>
+<p>Under ett avsnitts förtexter visas <span class="ui">Hoppa över intro</span> längst ned till höger i bilden och hoppar till där avsnittet börjar. Under eftertexterna spelar <span class="ui">Nästa avsnitt</span> seriens nästa osedda avsnitt, precis som när avsnittet tar slut. På Apple TV är knappen redan markerad, så ett klick räcker. I seriens sista avsnitt visas i stället <span class="ui">Hoppa till slutet</span>, som avslutar avsnittet.</p>
+<p>Servern hittar en säsongs intro och eftertexter första gången ett av dess avsnitt spelas, genom att jämföra det med nästa avsnitt, och hittar dem sedan i säsongens övriga avsnitt. Första gången visas knappen några sekunder in i introt, därefter direkt när avsnittet börjar. Ett avsnitt vars förtexter eller eftertexter inte liknar resten av säsongens har ingen knapp.</p>
 <h2>Reglage</h2>
 <table>
 <tr><th>För att</th><th>Mac</th><th>iPad och iPhone</th><th>Apple TV</th></tr>
@@ -28,11 +31,15 @@ Spela, markeras avsnittet som sett och seriens nästa osedda avsnitt spelas.</p>
 iPad och iPhone har bild-i-bild. Skärmen förblir på medan ett avsnitt spelas.</p>
 <h2>Videokvalitet</h2>
 <p>En mindre storlek använder mindre data på en långsam anslutning. Datorn med biblioteket skapar den medan du tittar.</p>
-<p><span class="ui">Original</span> · <span class="ui">Automatiskt</span> · <span class="ui">HD</span> · <span class="ui">SD</span></p>
+<p><span class="ui">Original</span> · <span class="ui">Automatiskt</span> · <span class="ui">HD</span> · <span class="ui">SD</span> · <span class="ui">Låg</span></p>
+<h2>Titta i 3D</h2>
+<p>På Mac, iPad, iPhone och Apple TV, och i Safari, kan ett avsnitt spelas i 3D, som servern skapar medan det strömmas. Knappen <span class="ui">Titta i 3D</span> i spelaren slår på eller av 3D där du är, och nästa avsnitt spelas på samma sätt.</p>
+<p>I <span class="ui">3D-inställningar</span> anger <span class="ui">Visning</span> hur du ser det: med färgade glasögon (<span class="ui">Röd/cyan-glasögon</span>, <span class="ui">Röd/blå-glasögon</span>, <span class="ui">Grön/magenta-glasögon</span> eller <span class="ui">Bärnsten/blå-glasögon</span>) eller utan glasögon: <span class="ui">Sida vid sida, korsade blickar</span>, där du korsar blicken tills de två bilderna möts, eller <span class="ui">Sida vid sida, parallell blick</span>, där du tittar genom skärmen ut i fjärran. <span class="ui">Djup</span>, <span class="ui">Skärm</span>, <span class="ui">Undertexter</span> och <span class="ui">Kvalitet</span> fungerar som på Apple Vision Pro.</p>
 <h2>Om uppspelningen stannar</h2>
 <p>Om videon slutar komma fram under några sekunder läser spelaren in den på nytt på samma ställe, och
 försöker igen med en video som misslyckats av sig själv.</p>
+<h2>Om dess fil inte kan hittas</h2>
+<p>Om en avsnitts fil har flyttats, bytts namn eller tagits bort, anger programmet det och erbjuder <span class="ui">Hitta fil…</span> : välj filen, så använder TV-appens bibliotek den från och med då, på alla enheter. Om andra avsnitt av programmet inte heller kan hitta sina filer, och mappen du valde innehåller filer med deras namn, erbjuder programmet att använda dem också. Andra enheter och webbläsaren säger att Macen inte kan hitta filen: spela upp avsnittet på Macen med biblioteket för att hitta det.</p>
 <div class="see"><h3>Se även</h3><ul><li><a href="show-page.html">Seriesidan och rollistan</a></li><li><a href="apple-tv.html">Apple TV</a></li></ul></div>
-<script src="../shared/langnav.js"></script>
 </body>
 </html>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Přehrávání epizod</title>
 <meta name="description" content="Místa pro pokračování, další epizoda, přeskakování, zvětšení, celá obrazovka a Obraz v obraze." />
-<meta name="keywords" content="přehrát, přehrávač, pokračovat, další epizoda, přeskočit, zvětšit, celá obrazovka, obraz v obraze, titulky" />
+<meta name="keywords" content="přehrát, přehrávač, pokračovat, další epizoda, přeskočit, zvětšit, celá obrazovka, obraz v obraze, titulky, chybějící soubor, najít, 3D" />
 <link rel="stylesheet" href="../shared/style.css" />
 </head>
 <body>
@@ -16,6 +16,9 @@
 <p>Epizoda začne tam, kde jste skončili. Místo se ukládá každou minutu a při pozastavení nebo zavření,
 takže můžete pokračovat na jiném zařízení. Přehrání až do konce, nebo přeskočení na konec a stisknutí
 Přehrát, epizodu označí jako zhlédnutou a pokračuje další nezhlédnutou epizodou seriálu.</p>
+<h2>Přeskočit úvod a Další díl</h2>
+<p>Během úvodních titulků dílu se vpravo dole v obraze objeví <span class="ui">Přeskočit úvod</span> a skočí tam, kde díl začíná. Během závěrečných titulků <span class="ui">Další díl</span> přehraje další nezhlédnutý díl seriálu, stejně jako po dohrání do konce. Na Apple TV je tlačítko rovnou vybrané, takže stačí jedno kliknutí. U posledního dílu seriálu je místo něj <span class="ui">Přeskočit na konec</span>, které díl dokončí.</p>
+<p>Server najde úvod a závěrečné titulky řady, když se poprvé přehraje některý z jejích dílů, porovnáním s dalším dílem, a pak je najde v ostatních dílech řady. Poprvé se tlačítko objeví několik sekund po začátku úvodu, potom hned na začátku dílu. Díl, jehož úvodní nebo závěrečné titulky nejsou jako ve zbytku řady, tlačítko nemá.</p>
 <h2>Ovládání</h2>
 <table>
 <tr><th>Akce</th><th>Mac</th><th>iPad a iPhone</th><th>Apple TV</th></tr>
@@ -28,11 +31,15 @@ Přehrát, epizodu označí jako zhlédnutou a pokračuje další nezhlédnutou 
 iPad a iPhone mají Obraz v obraze. Během přehrávání epizody zůstává obrazovka zapnutá.</p>
 <h2>Kvalita videa</h2>
 <p>Menší velikost spotřebuje při pomalém připojení méně dat. Mac s knihovnou ji vytváří během sledování.</p>
-<p><span class="ui">Původní</span> · <span class="ui">Automaticky</span> · <span class="ui">HD</span> · <span class="ui">SD</span></p>
+<p><span class="ui">Původní</span> · <span class="ui">Automaticky</span> · <span class="ui">HD</span> · <span class="ui">SD</span> · <span class="ui">Nízká</span></p>
+<h2>Sledovat ve 3D</h2>
+<p>Na Macu, iPadu, iPhonu a Apple TV a v Safari se díl může přehrávat ve 3D, které server vytváří během streamování. Tlačítko <span class="ui">Sledujte ve 3D</span> v přehrávači zapne nebo vypne 3D tam, kde právě jste, a další díly se přehrají stejně.</p>
+<p>V <span class="ui">3D nastavení</span> určuje <span class="ui">Sledování</span>, jak se díváte: s barevnými brýlemi (<span class="ui">Červeno-azurové brýle</span>, <span class="ui">Červeno-modré brýle</span>, <span class="ui">Zeleno-purpurové brýle</span> nebo <span class="ui">Jantarovo-modré brýle</span>), nebo bez brýlí: <span class="ui">Vedle sebe, křížové sledování</span>, kdy šilháte, dokud se oba obrazy nespojí, nebo <span class="ui">Vedle sebe, paralelní sledování</span>, kdy se díváte skrz obrazovku do dálky. <span class="ui">Hloubka</span>, <span class="ui">Obrazovka</span>, <span class="ui">Titulky</span> a <span class="ui">Kvalitní</span> fungují jako na Apple Vision Pro.</p>
 <h2>Když se přehrávání zastaví</h2>
 <p>Pokud video na několik sekund přestane přicházet, přehrávač ho znovu načte na stejném místě a
 neúspěšné video sám zkusí znovu.</p>
+<h2>Pokud soubor nelze nalézt</h2>
+<p>Pokud byl soubor s epizodou přesunut, přejmenován nebo smazán, přehrávání epizody na Macu s knihovnou to oznámí a nabídne <span class="ui">Najít soubor…</span> : vyberte soubor a knihovna televizní aplikace jej od té doby použije na všech zařízeních. Pokud ani ostatní epizody pořadu nemohou najít své soubory a vybraná složka obsahuje soubory s jejich názvy, nabídne se použití i těchto. Ostatní zařízení a prohlížeč oznámí, že Mac soubor nemůže najít: přehrajte epizodu na Macu s knihovnou a vyhledejte jej.</p>
 <div class="see"><h3>Viz také</h3><ul><li><a href="show-page.html">Stránka seriálu a obsazení</a></li><li><a href="apple-tv.html">Apple TV</a></li></ul></div>
-<script src="../shared/langnav.js"></script>
 </body>
 </html>

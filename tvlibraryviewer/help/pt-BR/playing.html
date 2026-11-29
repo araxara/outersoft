@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Reproduzir episódios</title>
 <meta name="description" content="Pontos de retomada, o próximo episódio, pular, zoom, tela cheia e Picture in Picture." />
-<meta name="keywords" content="reproduzir, player, retomar, continuar, próximo episódio, pular, zoom, tela cheia, picture in picture, legendas" />
+<meta name="keywords" content="reproduzir, player, retomar, continuar, próximo episódio, pular, zoom, tela cheia, picture in picture, legendas, Arquivo ausente, localize, 3D" />
 <link rel="stylesheet" href="../shared/style.css" />
 </head>
 <body>
@@ -16,6 +16,9 @@
 <p>Um episódio começa onde você parou. A posição é salva a cada minuto e quando você pausa ou o
 fecha, para que você possa continuar em outro dispositivo. Reproduzir até o fim, ou pular para o fim e pressionar
 Reproduzir, marca o episódio como assistido e passa para o próximo episódio não assistido da série.</p>
+<h2>Pular abertura e Próximo episódio</h2>
+<p>Durante a abertura de um episódio, <span class="ui">Pular abertura</span> aparece no canto inferior direito da imagem e pula para onde o episódio começa. Durante os créditos finais, <span class="ui">Próximo episódio</span> reproduz o próximo episódio não assistido da série, como acontece ao chegar ao fim. Na Apple TV o botão já está em foco, então basta um clique. No último episódio de uma série aparece <span class="ui">Pular para o fim</span> no lugar, que termina o episódio.</p>
+<p>O servidor encontra a abertura e os créditos de uma temporada na primeira vez que um dos episódios é reproduzido, comparando-o com o próximo episódio, e depois os encontra nos outros episódios da temporada. Na primeira vez, o botão aparece alguns segundos depois do início da abertura; depois disso, assim que o episódio começa. Um episódio cuja abertura ou créditos não são como os do resto da temporada não tem botão.</p>
 <h2>Controles</h2>
 <table>
 <tr><th>Para</th><th>Mac</th><th>iPad e iPhone</th><th>Apple TV</th></tr>
@@ -28,11 +31,15 @@ Reproduzir, marca o episódio como assistido e passa para o próximo episódio n
 o iPad e o iPhone têm Picture in Picture. A tela fica ligada enquanto um episódio é reproduzido.</p>
 <h2>Qualidade do vídeo</h2>
 <p>Um tamanho menor usa menos dados em uma conexão lenta. O Mac com a biblioteca o cria enquanto você assiste.</p>
-<p><span class="ui">Original</span> · <span class="ui">Automático</span> · <span class="ui">HD</span> · <span class="ui">SD</span></p>
+<p><span class="ui">Original</span> · <span class="ui">Automático</span> · <span class="ui">HD</span> · <span class="ui">SD</span> · <span class="ui">Baixa</span></p>
+<h2>Assistir em 3D</h2>
+<p>No Mac, iPad, iPhone e Apple TV, e no Safari, um episódio pode ser reproduzido em 3D, criado pelo servidor durante a transmissão. O botão <span class="ui">Assista em 3D</span> no player liga ou desliga o 3D de onde você está, e os próximos episódios são reproduzidos da mesma forma.</p>
+<p>Em <span class="ui">Configurações 3D</span>, <span class="ui">Exibição</span> define como você vê: com óculos coloridos (<span class="ui">Óculos vermelho/ciano</span>, <span class="ui">Óculos vermelho/azul</span>, <span class="ui">Óculos verde/magenta</span> ou <span class="ui">Óculos âmbar/azul</span>) ou sem óculos: <span class="ui">Lado a lado, visão cruzada</span>, cruzando os olhos até as duas imagens se juntarem, ou <span class="ui">Lado a lado, visão paralela</span>, olhando através da tela, ao longe. <span class="ui">Profundidade</span>, <span class="ui">Tela</span>, <span class="ui">Legendas</span> e <span class="ui">Qualidade</span> funcionam como no Apple Vision Pro.</p>
 <h2>Se a reprodução parar</h2>
 <p>Se o vídeo deixar de chegar por alguns segundos, o player o carrega de novo no mesmo ponto e
 tenta novamente sozinho um vídeo que falhou.</p>
+<h2>Se o arquivo não puder ser encontrado</h2>
+<p>Se o arquivo de um episódio foi movido, renomeado ou excluído, ao reproduzi-lo no Mac com a biblioteca, o sistema informará isso e oferecerá a <span class="ui">Localizar arquivo…</span> : selecione o arquivo e a biblioteca do app TV o utilizará a partir desse momento, em todos os dispositivos. Se outros episódios da série também não conseguirem encontrar seus arquivos e a pasta escolhida contiver arquivos com os mesmos nomes, o app oferecerá a opção de usar esses arquivos também. Outros dispositivos e o navegador indicarem que o Mac não consegue encontrar o arquivo: reproduza o episódio no Mac com a biblioteca para localizá-lo.</p>
 <div class="see"><h3>Consulte também</h3><ul><li><a href="show-page.html">A página da série e o elenco</a></li><li><a href="apple-tv.html">Apple TV</a></li></ul></div>
-<script src="../shared/langnav.js"></script>
 </body>
 </html>

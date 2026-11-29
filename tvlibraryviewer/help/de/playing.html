@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Folgen abspielen</title>
 <meta name="description" content="Wiedergabepositionen, die nächste Folge, springen, zoomen, Vollbild und Bild-in-Bild." />
-<meta name="keywords" content="abspielen, Player, fortsetzen, weiter, nächste Folge, springen, zoomen, Vollbild, Bild-in-Bild, Untertitel" />
+<meta name="keywords" content="abspielen, Player, fortsetzen, weiter, nächste Folge, springen, zoomen, Vollbild, Bild-in-Bild, Untertitel, Fehlende Datei, suchen, 3D" />
 <link rel="stylesheet" href="../shared/style.css" />
 </head>
 <body>
@@ -16,6 +16,9 @@
 <p>Eine Folge beginnt dort, wo du aufgehört hast. Die Position wird jede Minute gesichert und wenn du pausierst oder
 schließt, sodass du auf einem anderen Gerät weiterschauen kannst. Wenn du bis zum Ende schaust oder zum Ende springst und auf
 „Abspielen“ drückst, wird die Folge als gesehen markiert und es geht mit der nächsten ungesehenen Folge der Serie weiter.</p>
+<h2>Intro überspringen und Nächste Folge</h2>
+<p>Während des Vorspanns einer Folge erscheint <span class="ui">Intro überspringen</span> unten rechts im Bild und springt dorthin, wo die Folge beginnt. Während des Abspanns spielt <span class="ui">Nächste Folge</span> die nächste ungesehene Folge der Serie, wie es auch am Ende geschieht. Auf dem Apple TV hat die Taste den Fokus, ein Klick genügt. Bei der letzten Folge einer Serie erscheint stattdessen <span class="ui">Zum Ende springen</span>, das die Folge beendet.</p>
+<p>Der Server findet Vorspann und Abspann einer Staffel, wenn eine ihrer Folgen zum ersten Mal läuft, indem er sie mit der nächsten Folge vergleicht, und findet sie dann in den übrigen Folgen der Staffel. Beim ersten Mal erscheint die Taste einige Sekunden nach Beginn des Vorspanns, danach sofort beim Start der Folge. Eine Folge, deren Vorspann oder Abspann nicht wie die der übrigen Staffel ist, hat keine Taste.</p>
 <h2>Steuerung</h2>
 <table>
 <tr><th>Aktion</th><th>Mac</th><th>iPad und iPhone</th><th>Apple TV</th></tr>
@@ -28,11 +31,15 @@ schließt, sodass du auf einem anderen Gerät weiterschauen kannst. Wenn du bis 
 iPad und iPhone unterstützen Bild-in-Bild. Der Bildschirm bleibt an, während eine Folge läuft.</p>
 <h2>Videoqualität</h2>
 <p>Eine kleinere Größe verbraucht bei langsamer Verbindung weniger Daten. Der Mac mit der Mediathek erstellt sie, während du schaust.</p>
-<p><span class="ui">Original</span> · <span class="ui">Automatisch</span> · <span class="ui">HD</span> · <span class="ui">SD</span></p>
+<p><span class="ui">Original</span> · <span class="ui">Automatisch</span> · <span class="ui">HD</span> · <span class="ui">SD</span> · <span class="ui">Niedrig</span></p>
+<h2>In 3D ansehen</h2>
+<p>Auf Mac, iPad, iPhone und Apple TV sowie in Safari kann eine Folge in 3D laufen, die der Server beim Streamen erzeugt. Die Taste <span class="ui">In 3D ansehen</span> im Player schaltet 3D an der aktuellen Stelle ein oder aus, und die nächsten Folgen laufen genauso.</p>
+<p>In <span class="ui">3D-Einstellungen</span> legt <span class="ui">Wiedergabe</span> fest, wie du es siehst: mit Farbbrille (<span class="ui">Rot-Cyan-Brille</span>, <span class="ui">Rot-Blau-Brille</span>, <span class="ui">Grün-Magenta-Brille</span> oder <span class="ui">Bernstein-Blau-Brille</span>) oder ohne Brille: <span class="ui">Nebeneinander, Kreuzblick</span>, wobei du die Augen kreuzt, bis die beiden Bilder verschmelzen, oder <span class="ui">Nebeneinander, Parallelblick</span>, wobei du durch den Bildschirm in die Ferne blickst. <span class="ui">Tiefe</span>, <span class="ui">Bildschirm</span>, <span class="ui">Untertitel</span> und <span class="ui">Qualität</span> funktionieren wie auf der Apple Vision Pro.</p>
 <h2>Wenn es stockt</h2>
 <p>Kommt das Video einige Sekunden lang nicht an, lädt der Player es an derselben Stelle neu und
 versucht ein fehlgeschlagenes Video von selbst erneut.</p>
+<h2>Wenn die Datei nicht gefunden werden kann</h2>
+<p>Wurde die Datei einer Folge verschoben, umbenannt oder gelöscht, zeigt die Wiedergabe auf dem Mac mit der Mediathek dies an und bietet <span class="ui">Suchen …</span> an: Wählen Sie die Datei aus, und die Mediathek der TV-App verwendet sie fortan auf allen Geräten. Falls auch andere Folgen der Serie ihre Dateien nicht finden und der ausgewählte Ordner Dateien mit den entsprechenden Namen enthält, werden diese ebenfalls zur Verwendung angeboten. Andere Geräte und der Browser melden, dass der Mac die Datei nicht finden kann: Spielen Sie die Folge auf dem Mac mit der Mediathek ab, um sie zu finden.</p>
 <div class="see"><h3>Siehe auch</h3><ul><li><a href="show-page.html">Die Serienseite und die Besetzung</a></li><li><a href="apple-tv.html">Apple TV</a></li></ul></div>
-<script src="../shared/langnav.js"></script>
 </body>
 </html>
