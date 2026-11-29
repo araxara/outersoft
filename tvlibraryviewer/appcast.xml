@@ -4,13 +4,22 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.8</title>
-            <pubDate>Sat, 28 Nov 2026 02:05:28 -0700</pubDate>
-            <sparkle:version>169</sparkle:version>
+            <pubDate>Sat, 28 Nov 2026 17:42:45 -0700</pubDate>
+            <sparkle:version>171</sparkle:version>
             <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.8 <span class="when">November 27, 2026 · build 169</span></h2>
+            <description><![CDATA[    <h2>Version 1.8 <span class="when">November 28, 2026 · build 171</span></h2>
     <ul>
+      <li><b>Low</b>, a new video size below SD (360p, about 260 kbit/s with the sound), for a
+        connection too slow for SD. Choose it in Video Quality on the Mac, iPad, iPhone, Apple TV and
+        Vision Pro, or in the web client's size menu; Automatic now goes down to it too.</li>
+      <li>The server shows a notification when its video encoder stops working, so it can't make the
+        smaller sizes or 3D, and says that restarting the computer fixes it.</li>
+      <li>Web client: when a smaller size or 3D can't be made, the player says so over the picture
+        (and why, when it's the server's video encoder) and goes on with the original, rather than
+        staying on Original without a word. The size menu marks the smaller sizes "not available
+        now"; choosing one again tries afresh.</li>
       <li>Every app opens on the view and genre you chose last, after a relaunch or an update too
         (the iPad, iPhone and Vision Pro always opened on Recently Added, and the Apple TV on Recently
         Watched with all genres). The first time, each opens on Recently Watched, first in the list.</li>
@@ -43,7 +52,7 @@
         (since 1.7 it gave up after the first failure).</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8-169.zip" length="55877232" type="application/octet-stream" sparkle:edSignature="jugcQ0ayDWkZlzzQd4cN+tFCaasoaVlrL/7jZL0RRBtwaVL6pm/M7uzxTPQlDQQDfxeeDex6WByQ1RpiZym+Cw=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8-171.zip" length="55896326" type="application/octet-stream" sparkle:edSignature="0gZZVuGsX1rKe1CEQTLeO8F/VxC2UQvyjxogXbtsbj0hlMGIVIaP7rjTj9QaSycS3OXv43e3myOHCGx0cc1BBw=="/>
         </item>
     </channel>
 </rss>
