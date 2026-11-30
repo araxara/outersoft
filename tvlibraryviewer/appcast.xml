@@ -4,13 +4,21 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.8</title>
-            <pubDate>Mon, 30 Nov 2026 00:19:33 -0700</pubDate>
-            <sparkle:version>172</sparkle:version>
+            <pubDate>Mon, 30 Nov 2026 00:52:40 -0700</pubDate>
+            <sparkle:version>173</sparkle:version>
             <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.8 <span class="when">November 30, 2026 · build 172</span></h2>
+            <description><![CDATA[    <h2>Version 1.8 <span class="when">November 30, 2026 · build 173</span></h2>
     <ul>
+      <li>iPhone, iPad, Vision Pro and Apple TV: Refresh, and reconnecting to the server, now always
+        bring the library up to date. A library load cut off by a poor connection (an iPhone in a
+        car, say) could hold up every later one for up to 15 minutes, so Refresh did nothing and the
+        shows stayed hours behind.</li>
+      <li>Pictures already saved on a device show at once, and are checked with the server in the
+        background, instead of each waiting on the server first. Over a poor connection, with an
+        episode streaming, CarPlay's lists came back without pictures after an episode played or a
+        show was opened.</li>
       <li><b>Reduce Loud Sounds</b>: makes quiet sounds like dialogue much louder and loud scenes only a
         little, so everything is easy to hear at one volume, in a car say. On the Mac, iPad, iPhone
         (and CarPlay) and Vision Pro it's beside Video Quality, and works when the original size or a
@@ -58,7 +66,7 @@
         (since 1.7 it gave up after the first failure).</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8-172.zip" length="55947370" type="application/octet-stream" sparkle:edSignature="Abn/iDl/Btv4BsR9BEaSXDoCOMECqVBLqY6kgMf3WrX49gQ8XODht5djOaIk4OS6etmjpNrBrSVKRTqdFKgKBw=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8-173.zip" length="55952834" type="application/octet-stream" sparkle:edSignature="mjfFeETHwssDAWH3D0J143i8ySVA7blP6KNFbiN6m07fFJZg8DN5Up/x4vjk/hxNXIvf2jOfnkwE4Tqo9L29BA=="/>
         </item>
     </channel>
 </rss>
