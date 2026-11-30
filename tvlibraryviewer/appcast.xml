@@ -4,13 +4,16 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.8</title>
-            <pubDate>Mon, 30 Nov 2026 00:52:40 -0700</pubDate>
-            <sparkle:version>173</sparkle:version>
+            <pubDate>Mon, 30 Nov 2026 12:54:02 -0700</pubDate>
+            <sparkle:version>174</sparkle:version>
             <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.8 <span class="when">November 30, 2026 · build 173</span></h2>
+            <description><![CDATA[    <h2>Version 1.8 <span class="when">November 30, 2026 · build 174</span></h2>
     <ul>
+      <li>iPad and iPhone: Recently Watched shows each show's new watch count after it changes,
+        as the Mac does. A tile could keep an old count (14 of 19 when all 20 were watched) until
+        another view was opened.</li>
       <li>iPhone, iPad, Vision Pro and Apple TV: Refresh, and reconnecting to the server, now always
         bring the library up to date. A library load cut off by a poor connection (an iPhone in a
         car, say) could hold up every later one for up to 15 minutes, so Refresh did nothing and the
@@ -66,7 +69,7 @@
         (since 1.7 it gave up after the first failure).</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8-173.zip" length="55952834" type="application/octet-stream" sparkle:edSignature="mjfFeETHwssDAWH3D0J143i8ySVA7blP6KNFbiN6m07fFJZg8DN5Up/x4vjk/hxNXIvf2jOfnkwE4Tqo9L29BA=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8-174.zip" length="55954052" type="application/octet-stream" sparkle:edSignature="MKNizp1/Hg+V5ukdyAWzUjzH3cnN8NG/sKedu475Ppo4bp9Gacjaevtjv6jWyYaYJkX5GJQurZpXIJAMRKKhCQ=="/>
         </item>
     </channel>
 </rss>
