@@ -4,19 +4,26 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.8.1</title>
-            <pubDate>Tue, 01 Dec 2026 14:36:14 -0700</pubDate>
-            <sparkle:version>178</sparkle:version>
+            <pubDate>Tue, 01 Dec 2026 15:13:51 -0700</pubDate>
+            <sparkle:version>179</sparkle:version>
             <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.8.1 <span class="when">December 1, 2026 · build 178</span></h2>
+            <description><![CDATA[    <h2>Version 1.8.1 <span class="when">December 1, 2026 · build 179</span></h2>
     <ul>
+      <li>Many episodes added at once by AppleScript (Add-Subtitles run on several shows together, say) no
+        longer make the server stop answering the people watching. The TV app is asked from a thread
+        of its own, one request at a time, and a viewer's resume point or watched mark goes ahead of
+        the adds waiting their turn. Checking whether a file is already in the library takes two
+        requests to the TV app instead of two for every episode of the show, and Get Info and long
+        descriptions in the browser no longer wait for the server's window.</li>
       <li>iPhone Duo: in Safari on the folded phone's front screen, the web client now fills the whole
         screen instead of stopping beside Safari's strip of buttons on the right. The pictures run on
         under the strip as you scroll, while the buttons, text, dialogs and player controls stay clear
         of it. It works with Safari's fingerprinting protection on too (private tabs, or Advanced Tracking and
         Fingerprinting Protection for all browsing), which hides the screen's size from pages. Nothing
-        changes on its side, unfolded, or on other phones.</li>
+        changes on its side, unfolded, or on other phones. With Keep a Log on (About), the sizes Safari gives
+        are in the log.</li>
       <li>CarPlay: scrolling through Recently Watched or opening a show with many episodes no longer
         closes the app. The pictures kept in memory are now limited by size as well as number (they
         could take over 2 GB on the iPhone), and the car's small pictures are made without decoding
@@ -31,7 +38,7 @@
         file has been rewritten (adding subtitles again, say), instead of adding the episode a second time.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.1-178.zip" length="56001252" type="application/octet-stream" sparkle:edSignature="Gt7G3YAMNkNKYlGUF0WrYnNvCCft7PHEYGWYwgZS5rSBMVXLm2mnp4pYDNLo260+qR20saasBYtEqxi5xOraAw=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.1-179.zip" length="56013293" type="application/octet-stream" sparkle:edSignature="EuMoU9rrC5bhgCqTgpjo3aV9n/wSTqm1PkJKE5g/uERwoHMEL8sv7QEx9DA6T1j5orK5rcN5tAouwZ7ZmQnoAw=="/>
         </item>
     </channel>
 </rss>
