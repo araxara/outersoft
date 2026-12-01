@@ -4,13 +4,17 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.8.1</title>
-            <pubDate>Tue, 01 Dec 2026 00:50:12 -0700</pubDate>
-            <sparkle:version>176</sparkle:version>
+            <pubDate>Tue, 01 Dec 2026 14:09:32 -0700</pubDate>
+            <sparkle:version>177</sparkle:version>
             <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.8.1 <span class="when">December 1, 2026 · build 176</span></h2>
+            <description><![CDATA[    <h2>Version 1.8.1 <span class="when">December 1, 2026 · build 177</span></h2>
     <ul>
+      <li>iPhone Duo: in Safari on the folded phone's front screen, the web client now fills the whole
+        screen instead of stopping beside Safari's strip of buttons on the right. The pictures run on
+        under the strip as you scroll, while the buttons, text, dialogs and player controls stay clear
+        of it. Nothing changes on its side, unfolded, or on other phones.</li>
       <li>CarPlay: scrolling through Recently Watched or opening a show with many episodes no longer
         closes the app. The pictures kept in memory are now limited by size as well as number (they
         could take over 2 GB on the iPhone), and the car's small pictures are made without decoding
@@ -25,7 +29,7 @@
         file has been rewritten (adding subtitles again, say), instead of adding the episode a second time.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.1-176.zip" length="56001691" type="application/octet-stream" sparkle:edSignature="R3zq8ntzzAw1Gon2knQjEdYbAuS+Bqxk4UQxkzA+cnn66TTHR1/nrMWgm0dKfe5FGuDr8iFdyjihy8eDm5HbAg=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.1-177.zip" length="56002876" type="application/octet-stream" sparkle:edSignature="fwuKnZpUIyhUa1f7RRy5a0jKmeysKHfuv6/k8MUWvKVLbTnN0Yw37r3KzRQJ2ExfbhT+93w01I+P/sOQG68jBA=="/>
         </item>
     </channel>
 </rss>
