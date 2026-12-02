@@ -4,13 +4,17 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.8.1</title>
-            <pubDate>Tue, 01 Dec 2026 15:13:51 -0700</pubDate>
-            <sparkle:version>179</sparkle:version>
+            <pubDate>Tue, 01 Dec 2026 17:22:43 -0700</pubDate>
+            <sparkle:version>180</sparkle:version>
             <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.8.1 <span class="when">December 1, 2026 · build 179</span></h2>
+            <description><![CDATA[    <h2>Version 1.8.1 <span class="when">December 1, 2026 · build 180</span></h2>
     <ul>
+      <li>Pausing or finishing an episode in the server's own window now reaches the Apple TV, iPad,
+        iPhone and browsers at once. Before, they heard of it only once the TV app saved its library a
+        minute or more later, so a show paused on the server Mac resumed elsewhere from where it had
+        been before.</li>
       <li>Many episodes added at once by AppleScript (Add-Subtitles run on several shows together, say) no
         longer make the server stop answering the people watching. The TV app is asked from a thread
         of its own, one request at a time, and a viewer's resume point or watched mark goes ahead of
@@ -38,7 +42,7 @@
         file has been rewritten (adding subtitles again, say), instead of adding the episode a second time.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.1-179.zip" length="56013293" type="application/octet-stream" sparkle:edSignature="EuMoU9rrC5bhgCqTgpjo3aV9n/wSTqm1PkJKE5g/uERwoHMEL8sv7QEx9DA6T1j5orK5rcN5tAouwZ7ZmQnoAw=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.1-180.zip" length="56014497" type="application/octet-stream" sparkle:edSignature="x9u7/GqJ5PwmjFCyvtV3m7YeM2yIn3OLOwlqEgGkkPRiL6/fIdO7T85wQrEAr6p0+CIxLLf7wVp8oD/BDQ9+Dw=="/>
         </item>
     </channel>
 </rss>
