@@ -4,13 +4,16 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.8.1</title>
-            <pubDate>Wed, 02 Dec 2026 00:28:20 -0700</pubDate>
-            <sparkle:version>181</sparkle:version>
+            <pubDate>Wed, 02 Dec 2026 08:13:37 -0700</pubDate>
+            <sparkle:version>182</sparkle:version>
             <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.8.1 <span class="when">December 2, 2026 · build 181</span></h2>
+            <description><![CDATA[    <h2>Version 1.8.1 <span class="when">December 2, 2026 · build 182</span></h2>
     <ul>
+      <li>iPhone Duo: on the front screen, a show's cast now runs on under Safari's strip of buttons as you
+        scroll it, as the pictures do, instead of stopping at the strip with the last faces and names cut
+        in half.</li>
       <li>Audio languages: the one you choose in the player on the Apple TV, iPad, iPhone, Vision Pro or
         Mac is remembered for the show, so its next episode plays in it too, as in the browser. Switching
         language while an episode plays no longer leaves the Apple TV's picture frozen with the sound going
@@ -49,7 +52,7 @@
         file has been rewritten (adding subtitles again, say), instead of adding the episode a second time.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.1-181.zip" length="56026263" type="application/octet-stream" sparkle:edSignature="CW9iatuTZm2EFgIJ3A4PrGKnEkGFCzuVkAMDoFV4uayvBASPA7eQfmxLMeyaFFTNUOrzPxC+ds7rAB1deaswDg=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.1-182.zip" length="56025012" type="application/octet-stream" sparkle:edSignature="W+qE1iT/bzrSPZ/j6kf1d8jnbz7V8jELapXzpT/3sIH+aopce6el6c989OjpKbg18Uu7/WY7jolgNEbA/q+pBg=="/>
         </item>
     </channel>
 </rss>
