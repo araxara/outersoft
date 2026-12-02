@@ -42,8 +42,15 @@
     <p class="lead">What's new in each version, from the latest all the way back to the first. The Mac
     app updates itself; your other devices update through TestFlight.</p>
 
-    <h2>Version 1.8.1 <span class="when">December 1, 2026 · build 180</span></h2>
+    <h2>Version 1.8.1 <span class="when">December 2, 2026 · build 181</span></h2>
     <ul>
+      <li>Audio languages: the one you choose in the player on the Apple TV, iPad, iPhone, Vision Pro or
+        Mac is remembered for the show, so its next episode plays in it too, as in the browser. Switching
+        language while an episode plays no longer leaves the Apple TV's picture frozen with the sound going
+        on: the player starts the picture again where it was. Each switch is noted in the log.</li>
+      <li>Apple TV, iPad and iPhone: Play, Continue and Next Episode no longer sit for up to 16 seconds when
+        the server is slow to send the library, and pressing again while it waits no longer opens the
+        episode a second time over the first.</li>
       <li>Pausing or finishing an episode in the server's own window now reaches the Apple TV, iPad,
         iPhone and browsers at once. Before, they heard of it only once the TV app saved its library a
         minute or more later, so a show paused on the server Mac resumed elsewhere from where it had
