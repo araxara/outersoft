@@ -4,13 +4,16 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.8.2</title>
-            <pubDate>Fri, 04 Dec 2026 12:14:40 -0700</pubDate>
-            <sparkle:version>108020001</sparkle:version>
+            <pubDate>Fri, 04 Dec 2026 13:00:50 -0700</pubDate>
+            <sparkle:version>108020002</sparkle:version>
             <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.8.2 <span class="when">December 4, 2026 · build 1.8.2.1</span></h2>
+            <description><![CDATA[    <h2>Version 1.8.2 <span class="when">December 4, 2026 · build 1.8.2.2</span></h2>
     <ul>
+      <li>Adding episodes of a show that isn't in the library yet (with Add-Subtitles, or AppleScript's
+        <code>add episode</code>) works again. Since 1.8.1 the check for an episode already in the library
+        failed when the show had none, so no episode of a new show could be added.</li>
       <li><b>3D with coloured glasses</b>: truer colour. The 3D Settings have two new choices when glasses are
         chosen. <b>Color</b> sets how much colour to keep, from Gray through 25%, 50% and 75% to 100% (as before):
         less colour looks steadier, since a strong red or green looks different to each eye. <b>Mixing</b>
@@ -25,7 +28,7 @@
         why the eye behind the red lens sees things bluish for a minute after the glasses come off.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.2.1.zip" length="56176959" type="application/octet-stream" sparkle:edSignature="g/fqKzMCi68rHd46iWoNtt/3To8Qb3myvdK7CIqaNiBYlqJnLsgzaTAsEKCmDHfka2yggEC2l4tG6tQr6rqTBg=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.2.2.zip" length="56178113" type="application/octet-stream" sparkle:edSignature="uWKeN/J4LP073PS3FIm3CNqshpk0KAoqiftAWb8qnBjUaPh9eS+aUk/xIhykQBbqbVeG6o8oA/zvK8IJ6SKPDQ=="/>
         </item>
     </channel>
 </rss>
