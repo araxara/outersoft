@@ -3,45 +3,25 @@
     <channel>
         <title>TV Library Viewer</title>
         <item>
-            <title>1.8.2</title>
-            <pubDate>Sat, 05 Dec 2026 09:31:35 -0700</pubDate>
-            <sparkle:version>108020006</sparkle:version>
-            <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
+            <title>1.9</title>
+            <pubDate>Sat, 05 Dec 2026 14:45:30 -0700</pubDate>
+            <sparkle:version>109000001</sparkle:version>
+            <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.8.2 <span class="when">December 4, 2026 · build 1.8.2.6</span></h2>
+            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 5, 2026 · build 1.9.0.1</span></h2>
     <ul>
-      <li><b>Apple TV with a 3D TV</b>: 3D Settings › Viewing has <b>3D TV, Side by Side</b> and <b>3D TV, Top and
-        Bottom</b>, for a 3D TV with its own glasses (or a 3D projector). Both eyes' pictures are squeezed into one
-        ordinary 1080p picture, with the subtitles drawn into each, and the TV shows each eye its own in full
-        colour. Start the episode, then press the TV's 3D button and choose the same format. The help's Watch in 3D
-        page explains it.</li>
-      <li>Play starts at once on the Apple TV, iPad, iPhone and Vision Pro. Once the app had been opened or
-        come back from the background, every Play waited 6 seconds first: the check for changes made
-        elsewhere meanwhile was waited for in a way that always took its whole time limit, however soon it
-        was done. (Build 1.8.2.4 also saves the device's copy of the library in the background, which
-        didn't fix it.)</li>
-      <li>Mac: removing episodes, putting them back (Undo), marking them watched and the resume point saved
-        while playing no longer freeze the window for a moment, or for several seconds with many episodes,
-        and with it every device using the server. The TV app is now told on its own, in the background.</li>
-      <li>Adding episodes of a show that isn't in the library yet (with Add-Subtitles, or AppleScript's
-        <code>add episode</code>) works again. Since 1.8.1 the check for an episode already in the library
-        failed when the show had none, so no episode of a new show could be added.</li>
-      <li><b>3D with coloured glasses</b>: truer colour. The 3D Settings have two new choices when glasses are
-        chosen. <b>Color</b> sets how much colour to keep, from Gray through 25%, 50% and 75% to 100% (as before):
-        less colour looks steadier, since a strong red or green looks different to each eye. <b>Mixing</b>
-        (red/cyan only) chooses how the two eyes' pictures are combined: Standard (Dubois, as before),
-        Optimized (brighter reds), Half Color (the red eye's picture in grey, so reds stop shimmering) or
-        Simple (the most colour, with more ghosting).</li>
-      <li><b>Color Test</b>, in the same settings: pauses the episode and shows the moment you're at, made
-        with each mixing, beside the original in 2D, each with a strip of colour patches (red, orange,
-        yellow, green, cyan, blue, magenta, three skin tones, white and grey). Put the glasses on, choose the
-        one closest to the original and how much colour to keep; Done applies it and keeps it for next time.
-        On the Mac, iPad, iPhone, Apple TV and in the browser. The help's Watch in 3D page explains them, and
-        why the eye behind the red lens sees things bluish for a minute after the glasses come off.</li>
+      <li><b>Movies and Home Videos</b>: what the TV app files as movies and home videos now shows, in views of
+        their own after TV Shows (listed when the library has some), on the Mac, iPad, iPhone, Apple TV, Vision Pro
+        and in the browser. A movie's tile shows its length and whether it's been watched, and movies and home videos
+        are in Recently Added and Recently Watched with the shows. Until now they were left
+        out, and an episode of a show filed as a movie was counted as a TV episode. Unwatched, Partially Watched
+        and Completed list TV shows only.</li>
+      <li><b>Media Kind</b> in the menus of shows, seasons and episodes: TV Show, Movie or Home Video files them
+        under it, in the TV app's library too (for the main account, or one allowed to remove episodes).</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.2.6.zip" length="56225706" type="application/octet-stream" sparkle:edSignature="bod7F4sx4NPMDsKzYkO8Kg6UR7pS1QHXpA+U28Q3K7B/EmpELaNe1GExneX1Z5Lp4G1ko2bZ2o8pJcVkrl8ZAg=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.1.zip" length="56293902" type="application/octet-stream" sparkle:edSignature="+Cd2hzrbX+WD6YqeKhKoWhUhEFocT0TwbhNOZxYoKKXSCIdmh13Uo/oS+x0xmrjTjSLwNurm7LuLLCjqtSyVDg=="/>
         </item>
     </channel>
 </rss>
