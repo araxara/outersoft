@@ -4,21 +4,23 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.8.2</title>
-            <pubDate>Sat, 05 Dec 2026 02:13:36 -0700</pubDate>
-            <sparkle:version>108020005</sparkle:version>
+            <pubDate>Sat, 05 Dec 2026 09:31:35 -0700</pubDate>
+            <sparkle:version>108020006</sparkle:version>
             <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.8.2 <span class="when">December 4, 2026 · build 1.8.2.5</span></h2>
+            <description><![CDATA[    <h2>Version 1.8.2 <span class="when">December 4, 2026 · build 1.8.2.6</span></h2>
     <ul>
       <li><b>Apple TV with a 3D TV</b>: 3D Settings › Viewing has <b>3D TV, Side by Side</b> and <b>3D TV, Top and
         Bottom</b>, for a 3D TV with its own glasses (or a 3D projector). Both eyes' pictures are squeezed into one
         ordinary 1080p picture, with the subtitles drawn into each, and the TV shows each eye its own in full
         colour. Start the episode, then press the TV's 3D button and choose the same format. The help's Watch in 3D
         page explains it.</li>
-      <li>Play starts at once on the Apple TV (and the iPad, iPhone and a Mac playing a shared library):
-        it often waited 6 seconds first, mostly after another episode was closed, while the device saved
-        its copy of the whole library. That copy is now saved a moment later, in the background.</li>
+      <li>Play starts at once on the Apple TV, iPad, iPhone and Vision Pro. Once the app had been opened or
+        come back from the background, every Play waited 6 seconds first: the check for changes made
+        elsewhere meanwhile was waited for in a way that always took its whole time limit, however soon it
+        was done. (Build 1.8.2.4 also saves the device's copy of the library in the background, which
+        didn't fix it.)</li>
       <li>Mac: removing episodes, putting them back (Undo), marking them watched and the resume point saved
         while playing no longer freeze the window for a moment, or for several seconds with many episodes,
         and with it every device using the server. The TV app is now told on its own, in the background.</li>
@@ -39,7 +41,7 @@
         why the eye behind the red lens sees things bluish for a minute after the glasses come off.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.2.5.zip" length="56224592" type="application/octet-stream" sparkle:edSignature="O3yW2wzzcaZ3sqycbDv6o78SOfRBk2QuHxW+yuGuZ2+eHc7tRdvwCujuGfSZYKsCD7gsSE+VBR1eU4y2yO82DA=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.2.6.zip" length="56225706" type="application/octet-stream" sparkle:edSignature="bod7F4sx4NPMDsKzYkO8Kg6UR7pS1QHXpA+U28Q3K7B/EmpELaNe1GExneX1Z5Lp4G1ko2bZ2o8pJcVkrl8ZAg=="/>
         </item>
     </channel>
 </rss>
