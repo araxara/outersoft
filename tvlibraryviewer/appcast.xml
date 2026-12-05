@@ -4,18 +4,21 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.8.2</title>
-            <pubDate>Fri, 04 Dec 2026 16:23:47 -0700</pubDate>
-            <sparkle:version>108020003</sparkle:version>
+            <pubDate>Sat, 05 Dec 2026 01:21:49 -0700</pubDate>
+            <sparkle:version>108020004</sparkle:version>
             <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.8.2 <span class="when">December 4, 2026 · build 1.8.2.3</span></h2>
+            <description><![CDATA[    <h2>Version 1.8.2 <span class="when">December 4, 2026 · build 1.8.2.4</span></h2>
     <ul>
       <li><b>Apple TV with a 3D TV</b>: 3D Settings › Viewing has <b>3D TV, Side by Side</b> and <b>3D TV, Top and
         Bottom</b>, for a 3D TV with its own glasses (or a 3D projector). Both eyes' pictures are squeezed into one
         ordinary 1080p picture, with the subtitles drawn into each, and the TV shows each eye its own in full
         colour. Start the episode, then press the TV's 3D button and choose the same format. The help's Watch in 3D
         page explains it.</li>
+      <li>Play starts at once on the Apple TV (and the iPad, iPhone and a Mac playing a shared library):
+        it often waited 6 seconds first, mostly after another episode was closed, while the device saved
+        its copy of the whole library. That copy is now saved a moment later, in the background.</li>
       <li>Adding episodes of a show that isn't in the library yet (with Add-Subtitles, or AppleScript's
         <code>add episode</code>) works again. Since 1.8.1 the check for an episode already in the library
         failed when the show had none, so no episode of a new show could be added.</li>
@@ -33,7 +36,7 @@
         why the eye behind the red lens sees things bluish for a minute after the glasses come off.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.2.3.zip" length="56213455" type="application/octet-stream" sparkle:edSignature="o8if7ijD6XV7yTeg+hxmHpxMrBCPAbRRSbwsq58J+YtIr9uNG2TmRlh1+Ob5wZ6LYzITeG6eIwRTOPsk37C3BA=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.8.2.4.zip" length="56219502" type="application/octet-stream" sparkle:edSignature="rLJA013MsKOgx03KvzIUpfAXKGkHp5MkBonGYtSnzT5vdcSN1rLSD+Ziftv/GKvYq6IwxaernllKMHb/NKthDg=="/>
         </item>
     </channel>
 </rss>
