@@ -4,13 +4,21 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9</title>
-            <pubDate>Sat, 05 Dec 2026 14:45:30 -0700</pubDate>
-            <sparkle:version>109000001</sparkle:version>
+            <pubDate>Sun, 06 Dec 2026 00:07:05 -0700</pubDate>
+            <sparkle:version>109000002</sparkle:version>
             <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 5, 2026 · build 1.9.0.1</span></h2>
+            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 6, 2026 · build 1.9.0.2</span></h2>
     <ul>
+      <li><b>Special</b>: videos the server keeps out of the TV app's library, in a view of their own after Home
+        Videos, and in Recently Added and Recently Watched. Only accounts allowed to see them get them (Settings ›
+        Sharing › Accounts › Can see Special), on devices where Show Special is on: on the Account screen of the
+        iPad, iPhone, Apple TV, Vision Pro and a Mac showing a shared library, in the View menu for a Mac's own
+        library, and in About in the browser. Each account's watching is its own.</li>
+      <li><b>One 3D button</b> in the player, instead of two that didn't look related: on the Mac, iPad,
+        iPhone, Apple TV and in the browser, the 3D button opens Watch in 3D, with the 3D settings under it, and
+        is lit while the episode plays in 3D.</li>
       <li><b>Movies and Home Videos</b>: what the TV app files as movies and home videos now shows, in views of
         their own after TV Shows (listed when the library has some), on the Mac, iPad, iPhone, Apple TV, Vision Pro
         and in the browser. A movie's tile shows its length and whether it's been watched, and movies and home videos
@@ -21,7 +29,7 @@
         under it, in the TV app's library too (for the main account, or one allowed to remove episodes).</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.1.zip" length="56293902" type="application/octet-stream" sparkle:edSignature="+Cd2hzrbX+WD6YqeKhKoWhUhEFocT0TwbhNOZxYoKKXSCIdmh13Uo/oS+x0xmrjTjSLwNurm7LuLLCjqtSyVDg=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.2.zip" length="56365265" type="application/octet-stream" sparkle:edSignature="j/xzhD5bZyMT/U/dygqDFmWiSh37GuDM+9FsNcLumsOEa9PwXbp9QKMTWRHJyZYjEIuRrvvrOvu7ysy1kqmzDg=="/>
         </item>
     </channel>
 </rss>
