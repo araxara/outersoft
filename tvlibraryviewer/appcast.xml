@@ -4,13 +4,16 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9</title>
-            <pubDate>Mon, 07 Dec 2026 13:08:39 -0700</pubDate>
-            <sparkle:version>109000005</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 15:08:10 -0700</pubDate>
+            <sparkle:version>109000006</sparkle:version>
             <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 7, 2026 · build 1.9.0.5</span></h2>
+            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 7, 2026 · build 1.9.0.6</span></h2>
     <ul>
+      <li><b>HomeView and CarPlay</b>: video is now offered to a screen that can play it (over Wi-Fi), and if it
+        doesn't start, the sound plays instead. Recently Watched and Recently Added show the latest 60, and lists are
+        sent again only when they change, so taps are answered sooner.</li>
       <li><b>Top Shelf after waking</b>: each time you leave TV Library, the Apple TV is told to load the Top Shelf
         again, so it no longer stays on the plain picture until the app is quit.</li>
       <li><b>Apple TV Top Shelf</b>: movies and home videos are on it only once you've started them, so a batch
@@ -36,7 +39,7 @@
         under it, in the TV app's library too (for the main account, or one allowed to remove episodes).</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.5.zip" length="56378274" type="application/octet-stream" sparkle:edSignature="RBTtsWFT7fZOP6RNU+B2N72GA6k1UKatAJ5oIxjUk48QCVTE9MsfC+VyH6aK6UJY8ykbBkIk+eeKMyG11ozOCw=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.6.zip" length="56378602" type="application/octet-stream" sparkle:edSignature="ciuu1PTtOXRE6u2lNleggDmsTuWcHr55OvFXxld8e98OgE2gt/WywnLIeK/yZBEkqd1/c9uA3iOVmilGWl70Ag=="/>
         </item>
     </channel>
 </rss>
