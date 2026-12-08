@@ -4,13 +4,17 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9</title>
-            <pubDate>Mon, 07 Dec 2026 16:25:18 -0700</pubDate>
-            <sparkle:version>109000007</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 21:44:48 -0700</pubDate>
+            <sparkle:version>109000008</sparkle:version>
             <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 7, 2026 · build 1.9.0.7</span></h2>
+            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 7, 2026 · build 1.9.0.8</span></h2>
     <ul>
+      <li><b>Fewer pauses in CarPlay</b>: a car that plays only the sound is now sent only the sound, about an eighth
+        of the data, with up to five minutes kept ready for stretches with no signal. Reduce Loud Sounds works there too.</li>
+      <li><b>Streaming on the move</b>: when a connection goes dead, the app asks again on a new one within seconds,
+        while the episode is still playing.</li>
       <li><b>3D on HomeView</b>: <b>Watch in 3D</b> on a show's or episode's page plays it in 3D, and <b>Viewing</b>
         chooses colored glasses or side by side. Play is in 2D as before.</li>
       <li><b>HomeView keeps playing</b>: an episode no longer stops when HomeView closes the app's screen after about
@@ -43,7 +47,7 @@
         under it, in the TV app's library too (for the main account, or one allowed to remove episodes).</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.7.zip" length="56392810" type="application/octet-stream" sparkle:edSignature="FytnCYnJ6Zuaeu0BcjY8E1ypOwQGkaM+zLFz02ev8o1k6Lgl1Wu8daE9YfdmIpN7B+/x0UBRl1oFumsuVZo2DQ=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.8.zip" length="56399552" type="application/octet-stream" sparkle:edSignature="NPisbd4h8GAy9y94FAfMeQt7YTdNVyhJXViqLFi6A/ctBYZdBFbxWpiXzwoVwdZPnTUW28E9N0crDA5dWCflCA=="/>
         </item>
     </channel>
 </rss>
