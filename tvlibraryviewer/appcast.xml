@@ -4,13 +4,16 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9</title>
-            <pubDate>Tue, 08 Dec 2026 22:14:49 -0700</pubDate>
-            <sparkle:version>109000010</sparkle:version>
+            <pubDate>Wed, 09 Dec 2026 08:00:35 -0700</pubDate>
+            <sparkle:version>109000011</sparkle:version>
             <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 8, 2026 · build 1.9.0.10</span></h2>
+            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 9, 2026 · build 1.9.0.11</span></h2>
     <ul>
+      <li><b>Movies: cast and posters</b>: a movie's page now looks up cast and crew on TMDb (the same row as for TV
+        shows). Posters come from a <code>poster.jpg</code> beside the file when there is one, otherwise from TMDb,
+        and are filed in the TV app when that movie still has no artwork — so Home Sharing and Get Info see them too.</li>
       <li><b>A crash while playing</b>: fixed. It could happen on HomeView, or wherever an episode is streamed, as a
         connection closed.</li>
       <li><b>Fewer pauses in CarPlay</b>: a car that plays only the sound is now sent only the sound, about an eighth
@@ -50,7 +53,7 @@
         under it, in the TV app's library too (for the main account, or one allowed to remove episodes).</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.10.zip" length="56399866" type="application/octet-stream" sparkle:edSignature="EEPeBvk6wMUkXgyHhUe6R4KZBZGIOdNeNmtBdJZY/YAKB/eGaxJtmDT+mRLHMd4Qa0Zn0+ACB/tfPAhDZmVvBA=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.11.zip" length="56443284" type="application/octet-stream" sparkle:edSignature="P6A3It2LUCe3e+qK3QrKZvD7Cem+9SMi2EQx/6OSrfyedp5yomr81VCYmgkL+fvgvob+yqmn+aVqv3lxXopQAA=="/>
         </item>
     </channel>
 </rss>
