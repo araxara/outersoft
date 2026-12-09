@@ -4,12 +4,12 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9</title>
-            <pubDate>Mon, 07 Dec 2026 23:59:45 -0700</pubDate>
-            <sparkle:version>109000009</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 22:14:49 -0700</pubDate>
+            <sparkle:version>109000010</sparkle:version>
             <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 7, 2026 · build 1.9.0.9</span></h2>
+            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 8, 2026 · build 1.9.0.10</span></h2>
     <ul>
       <li><b>A crash while playing</b>: fixed. It could happen on HomeView, or wherever an episode is streamed, as a
         connection closed.</li>
@@ -50,7 +50,7 @@
         under it, in the TV app's library too (for the main account, or one allowed to remove episodes).</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.9.zip" length="56398554" type="application/octet-stream" sparkle:edSignature="A3v9ZanBrRqtL5gwi6NrBPb1pSjf0MQmRvbZ37dyqBr2/dNbEMSVGEX2rvhUFrVgwv/lDnnuE6vCu1+6IVTNBA=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.10.zip" length="56399866" type="application/octet-stream" sparkle:edSignature="EEPeBvk6wMUkXgyHhUe6R4KZBZGIOdNeNmtBdJZY/YAKB/eGaxJtmDT+mRLHMd4Qa0Zn0+ACB/tfPAhDZmVvBA=="/>
         </item>
     </channel>
 </rss>
