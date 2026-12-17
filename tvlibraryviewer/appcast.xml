@@ -4,13 +4,17 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9</title>
-            <pubDate>Mon, 14 Dec 2026 23:43:22 -0700</pubDate>
-            <sparkle:version>109000017</sparkle:version>
+            <pubDate>Wed, 16 Dec 2026 20:03:33 -0700</pubDate>
+            <sparkle:version>109000018</sparkle:version>
             <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 14, 2026 · build 1.9.0.17</span></h2>
+            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 16, 2026 · build 1.9.0.18</span></h2>
     <ul>
+      <li><b>Ordinary titles no longer stretch</b>: a fix for Watch in 3D off had treated short tags such as HOU
+        and FOU inside ordinary words (House, Without, Found, Four, Should) as Half Over-Under, so the player
+        cropped and stretched ordinary 2D episodes. Those tags are matched as whole words only, and only in the
+        file name when there is one — not in the episode title. On the iPhone, iPad, Mac, Apple TV and Vision Pro.</li>
       <li><b>Watch in 3D off on packed 3D</b>: Half Side-by-Side and Half Over-Under Blu-ray rips no longer stay
         side-by-side when Watch in 3D is off — the picture crops to one eye so it looks like normal 2D. On the
         iPhone, iPad, Mac and Apple TV.</li>
@@ -70,7 +74,7 @@
         under it, in the TV app's library too (for the main account, or one allowed to remove episodes).</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.17.zip" length="56555578" type="application/octet-stream" sparkle:edSignature="OZH82DAR+GH8sTtT7kxc9GO16tKMbFAGGfLyhorg7Y723HxlQlcbH4mtH3WLnBv2iNInkk/QQ4l+ki5JEUHaAQ=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.18.zip" length="56556887" type="application/octet-stream" sparkle:edSignature="9Xx/4jzkYGlsptQ5VS0gnkVjl2BXCB0XEfdUpOUCVns1uX9CvxxJNvhj1HYdLM4p8PfyQfP4dqtgHBve3Wn4DQ=="/>
         </item>
     </channel>
 </rss>
