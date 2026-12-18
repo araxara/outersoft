@@ -4,13 +4,17 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9</title>
-            <pubDate>Thu, 17 Dec 2026 16:31:28 -0700</pubDate>
-            <sparkle:version>109000019</sparkle:version>
+            <pubDate>Fri, 18 Dec 2026 02:18:22 -0700</pubDate>
+            <sparkle:version>109000020</sparkle:version>
             <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 17, 2026 · build 1.9.0.19</span></h2>
+            <description><![CDATA[    <h2>Version 1.9 <span class="when">December 18, 2026 · build 1.9.0.20</span></h2>
     <ul>
+      <li><b>Special timeline stills</b>: when a Special video is selected, a Timeline grid of about twenty
+        stills across its length appears underneath. Opening the video shows the grid without starting
+        playback; choosing a still seeks to that time and plays. On the Mac, iPad, iPhone, Apple TV,
+        Vision Pro and in the browser.</li>
       <li><b>Player titles</b>: long titles use a smaller type and wrap at about 80% of the player width, so they
         stay clear of the 3D button, volume and other chrome instead of wrapping early with empty space beside
         them. On the Mac, iPad, iPhone, Apple TV, Vision Pro and in the browser.</li>
@@ -77,7 +81,7 @@
         under it, in the TV app's library too (for the main account, or one allowed to remove episodes).</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.19.zip" length="56555882" type="application/octet-stream" sparkle:edSignature="asBzQhL6w8fOcsDStZ7MqvcUf+/OkxUEr2HTblaNP1L1qrujh7/pbMdwawFeypdGdlV0F77RaQF+y1bLQbeWAA=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.0.20.zip" length="56585027" type="application/octet-stream" sparkle:edSignature="rD6qPobeZJfI4LovMJ2qvrru4oQSyRsNbUKt3ZmExqsBvO+GjHGDhLD4/Lo25neco7Od3Lc+NYS9/g27Xl7dAw=="/>
         </item>
     </channel>
 </rss>
