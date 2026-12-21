@@ -4,13 +4,16 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9.2</title>
-            <pubDate>Mon, 21 Dec 2026 02:18:45 -0700</pubDate>
-            <sparkle:version>109020010</sparkle:version>
+            <pubDate>Mon, 21 Dec 2026 14:51:02 -0700</pubDate>
+            <sparkle:version>109020014</sparkle:version>
             <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 21, 2026 · build 1.9.2.10</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 21, 2026 · build 1.9.2.14</span></h2>
     <ul>
+      <li><b>Web episode resume</b>: Continue and episode clicks in the browser seek and play again. The web
+        player had left Reduce Loud Sounds helpers private, so startVideo never reached play. Web only; Mac,
+        iPad/iPhone, Apple TV and Vision Pro were already fine.</li>
       <li><b>Picture size after replace</b>: opening a movie, home video or Special detail re-reads the video’s
         width×height from the current file and updates the library when a replaced file left the old size
         stored. The Movies / Specials grids are unchanged. Mac, iPad/iPhone, Apple TV, Vision Pro and the web
@@ -29,7 +32,7 @@
         opening frame, which is often black while a title fades in. Timeline stills still start at the beginning.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.10.zip" length="56642542" type="application/octet-stream" sparkle:edSignature="DNdOMTKJ5qGT/RE/3reeLJybDMUusjAEoCS0FCxV2CDdtvwoZB4ZfHyELKdro7cWikKJ8Eb8EFLjPwkOnercDA=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.14.zip" length="56642888" type="application/octet-stream" sparkle:edSignature="HAfGwMGgKGumaLHKjZZWefpj3tMFZ8uUkVp80sKMP7cqWMe/Y3P5sVOZ7cWMbVw3lauTsHdF3gssnmPHAGOhAg=="/>
         </item>
     </channel>
 </rss>
