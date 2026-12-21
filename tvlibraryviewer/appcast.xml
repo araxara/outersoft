@@ -4,25 +4,28 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9.2</title>
-            <pubDate>Sun, 20 Dec 2026 23:50:02 -0700</pubDate>
-            <sparkle:version>109020004</sparkle:version>
+            <pubDate>Mon, 21 Dec 2026 01:43:07 -0700</pubDate>
+            <sparkle:version>109020007</sparkle:version>
             <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 20, 2026 · build 1.9.2.4</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 21, 2026 · build 1.9.2.7</span></h2>
     <ul>
       <li><b>AirPlay</b>: on iPhone and iPad, the player's own AirPlay control sends the episode to an Apple TV
         on the same network. It appears and fades with the transport controls. A streamed episode, including 3D,
         is offered on this device's Wi-Fi so the Apple TV can fetch the video. On the Mac, AirPlay is in the title
         bar and fades with the other player controls. Vision Pro still uses Mirror My View from Control Center.
         The Apple TV app and the browser are unchanged.</li>
+      <li><b>Detail posters</b>: show, movie and Special detail heroes follow the same Artwork orientation as the
+        library tiles (wide, tall ~2:3, or Automatic) instead of a fixed 16:9 crop. Episode stills stay 16:9.
+        Mac, iPad/iPhone, Apple TV, Vision Pro and the web client.</li>
       <li><b>Mac full screen</b>: after the player controls fade, the empty gray play bar no longer stays in the
         lower part of the picture. Windowed hide is unchanged.</li>
       <li><b>Web posters</b>: show tiles in the browser show their covers again. After 1.9.0.20 they asked for the
         opening frame, which is often black while a title fades in. Timeline stills still start at the beginning.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.4.zip" length="56622019" type="application/octet-stream" sparkle:edSignature="CKhjPyHQQDJuU4FXOSzT+k5cc5SDZdMzjFtHGZxzhIKxkXR/6UeW9kTGk/XuQX3QnIQO/AGjG9F5KNaAONlhBw=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.7.zip" length="56622030" type="application/octet-stream" sparkle:edSignature="o7Kvhoni0i89xiORB8wQoNfxqEs/Qb6A5w4og/MnLgBymBDSpQK1OKncfqqD3UhkxXa5tdUekD4i3RQabwJUCg=="/>
         </item>
     </channel>
 </rss>
