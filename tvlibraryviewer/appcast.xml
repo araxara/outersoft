@@ -4,13 +4,17 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9.2</title>
-            <pubDate>Mon, 21 Dec 2026 14:51:02 -0700</pubDate>
-            <sparkle:version>109020014</sparkle:version>
+            <pubDate>Tue, 22 Dec 2026 01:47:04 -0700</pubDate>
+            <sparkle:version>109020017</sparkle:version>
             <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 21, 2026 · build 1.9.2.14</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 22, 2026 · build 1.9.2.17</span></h2>
     <ul>
+      <li><b>Mac player bar</b>: after the player controls fade, the leftover gray pill or rounded glass bar
+        no longer stays over the picture, in a window or in full screen. The controls come back when you
+        move the pointer. Mac only; iPad/iPhone, Apple TV, Vision Pro and the web player do not use this
+        Mac HUD.</li>
       <li><b>Web episode resume</b>: Continue and episode clicks in the browser seek and play again. The web
         player had left Reduce Loud Sounds helpers private, so startVideo never reached play. Web only; Mac,
         iPad/iPhone, Apple TV and Vision Pro were already fine.</li>
@@ -27,12 +31,12 @@
         library tiles (wide, tall ~2:3, or Automatic) instead of a fixed 16:9 crop. Episode stills stay 16:9.
         Mac, iPad/iPhone, Apple TV, Vision Pro and the web client.</li>
       <li><b>Mac full screen</b>: after the player controls fade, the empty gray play bar no longer stays in the
-        lower part of the picture. Windowed hide is unchanged.</li>
+        lower part of the picture.</li>
       <li><b>Web posters</b>: show tiles in the browser show their covers again. After 1.9.0.20 they asked for the
         opening frame, which is often black while a title fades in. Timeline stills still start at the beginning.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.14.zip" length="56642888" type="application/octet-stream" sparkle:edSignature="HAfGwMGgKGumaLHKjZZWefpj3tMFZ8uUkVp80sKMP7cqWMe/Y3P5sVOZ7cWMbVw3lauTsHdF3gssnmPHAGOhAg=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.17.zip" length="56643994" type="application/octet-stream" sparkle:edSignature="RvgvNOhqBJmAqiFlvWyjsVc9SBtYKZdKxWi5M92MJqYPxk5D+QK6N/Cc3u2UdJgIBFiKEjAmT+t5Hma/W4+qDQ=="/>
         </item>
     </channel>
 </rss>
