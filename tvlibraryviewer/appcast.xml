@@ -4,13 +4,17 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9.2</title>
-            <pubDate>Tue, 22 Dec 2026 01:47:04 -0700</pubDate>
-            <sparkle:version>109020017</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 17:18:08 -0700</pubDate>
+            <sparkle:version>109020023</sparkle:version>
             <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 22, 2026 · build 1.9.2.17</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 24, 2026 · build 1.9.2.23</span></h2>
     <ul>
+      <li><b>Pause keeps the sound off</b>: on some files with more than one audio track, pausing could
+        freeze the picture while the audio kept playing. Pausing now settles the frame so the sound stops
+        too. Mac, iPad/iPhone, Apple TV and Vision Pro; the web player is a different player and was not
+        affected.</li>
       <li><b>Mac player bar</b>: after the player controls fade, the leftover gray pill or rounded glass bar
         no longer stays over the picture, in a window or in full screen. The controls come back when you
         move the pointer. Mac only; iPad/iPhone, Apple TV, Vision Pro and the web player do not use this
@@ -36,7 +40,7 @@
         opening frame, which is often black while a title fades in. Timeline stills still start at the beginning.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.17.zip" length="56643994" type="application/octet-stream" sparkle:edSignature="RvgvNOhqBJmAqiFlvWyjsVc9SBtYKZdKxWi5M92MJqYPxk5D+QK6N/Cc3u2UdJgIBFiKEjAmT+t5Hma/W4+qDQ=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.23.zip" length="56640267" type="application/octet-stream" sparkle:edSignature="4oxfzuAVmtX4NNU9o4s+2M0W1xdeG1bGIgby5ObdAY8mTY7egXx0uGmyoeKUMolWAVirC59ZI0kaHH/ay/M9Cg=="/>
         </item>
     </channel>
 </rss>
