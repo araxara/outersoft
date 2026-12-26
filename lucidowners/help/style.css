@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light dark;
+  --text: #1d1d1f;
+  --quiet: #5f6368;
+  --line: #d9dbde;
+  --panel: #f3f4f5;
+  --link: #0a5fb4;
+  --page: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #ececee;
+    --quiet: #a4a8ad;
+    --line: #44484d;
+    --panel: #2b2e31;
+    --link: #74b5f5;
+    --page: #1e1f21;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0 auto;
+  max-width: 44rem;
+  padding: 1.5rem max(1.25rem, env(safe-area-inset-right)) 4rem max(1.25rem, env(safe-area-inset-left));
+  background: var(--page);
+  color: var(--text);
+  font: 1rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 .75rem; }
+h2 { font-size: 1.2rem; line-height: 1.3; margin: 2.25rem 0 .5rem; }
+p, ul, ol { margin: 0 0 .9rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin-bottom: .4rem; }
+code { font: .9em ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
+nav { margin-bottom: 1.5rem; font-size: .95rem; }
+.intro { font-size: 1.1rem; color: var(--quiet); }
+.title { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.title img { width: 72px; height: 72px; }
+.title h1 { margin: 0; }
+.topics { list-style: none; margin: 1.5rem 0; padding: 0; border-top: 1px solid var(--line); }
+.topics li { margin: 0; border-bottom: 1px solid var(--line); }
+.topics a { display: block; padding: .85rem 0; font-weight: 600; }
+.topics span { display: block; color: var(--quiet); font-weight: 400; }
+.note { background: var(--panel); border-radius: 10px; padding: .85rem 1rem; }
+.table { overflow-x: auto; margin-bottom: 1.25rem; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; vertical-align: top; padding: .6rem .75rem .6rem 0; border-bottom: 1px solid var(--line); }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--quiet); font-size: .85rem; }
