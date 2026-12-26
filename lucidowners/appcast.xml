@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>LucidOwners</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Sat, 26 Dec 2026 11:32:15 -0700</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Version 1.0.0 <span class="when">build 16</span></h2>
+<ul>
+  <li><b>Updates</b>: the Mac app now keeps itself up to date. Choose LucidOwners › Check for Updates… to check right away.</li>
+  <li><b>Forum alerts</b>: turn them on in Settings and the Mac passes new forum alerts to your iPhone and iPad through your own iCloud.</li>
+  <li><b>New icon</b> on the Mac, iPhone and iPad.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/lucidowners/LucidOwners-1.0.0-16.zip" length="1557534" type="application/octet-stream" sparkle:edSignature="+RdZ9rd5Xk++dlucWSGg4fRsn6S9CeA7RHbhPNZ2mEjNxsZUVgCQmMjbf8Ny8Q3p82RaQ1oPXnMic+p19t52BQ=="/>
+        </item>
+    </channel>
+</rss>
