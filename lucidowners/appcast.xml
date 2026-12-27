@@ -4,13 +4,21 @@
         <title>LucidOwners</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sat, 26 Dec 2026 12:19:03 -0700</pubDate>
-            <sparkle:version>17</sparkle:version>
+            <pubDate>Sat, 26 Dec 2026 19:15:54 -0700</pubDate>
+            <sparkle:version>18</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Version 1.0.0 <span class="when">build 17</span></h2>
+            <description><![CDATA[<h2>Version 1.0.0 <span class="when">build 18</span></h2>
 <ul>
-  <li><b>Help</b>: a guide to the app's features. On the Mac, choose Help › LucidOwners Help. On iPhone and iPad, tap the bell in the app's controls.</li>
+  <li><b>Choose the language</b>: click or tap the globe next to the bell. On the Mac it's also in LucidOwners › Settings, and the app offers to reopen so its menus change too.</li>
+  <li><b>Help is one click away</b>: the question mark next to the bell opens the guide on the Mac, iPhone and iPad.</li>
+  <li><b>The guide is translated</b> into French, German, Dutch, Norwegian and Arabic. On the Mac it follows the language of macOS.</li>
+  <li><b>Mac update windows</b> are now fully translated, and the Mac window runs right to left in Arabic.</li>
+  <li><b>VoiceOver</b> reads the names of the Mac's toolbar buttons.</li>
+</ul>
+<h2>Version 1.0.0 <span class="when">build 17</span></h2>
+<ul>
+  <li><b>Help</b>: a guide to the app's features. On the Mac, choose Help › LucidOwners Help. On iPhone and iPad, it's in the app's controls.</li>
   <li><b>Languages</b>: the app's own menus, settings and alerts are now also in French, German, Dutch, Norwegian and Arabic. Forum pages stay as the website shows them.</li>
 </ul>
 <h2>Version 1.0.0 <span class="when">build 16</span></h2>
@@ -20,7 +28,7 @@
   <li><b>New icon</b> on the Mac, iPhone and iPad.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/lucidowners/LucidOwners-1.0.0-17.zip" length="1653919" type="application/octet-stream" sparkle:edSignature="OkO/GJCzf/gSj8Rhuw0ohqNaG4htstYdxI/EncxvKAiIK8zMwPSDwrjDk9xAFsFvlNw3YsDA6ssp20w8m8MwDg=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/lucidowners/LucidOwners-1.0.0-18.zip" length="2049196" type="application/octet-stream" sparkle:edSignature="pgnkSICmD0VoSd8w+ZZJe6Ek8+i0DXg1gRwzyCld5c9giNwAhzf0OheFMnAFdASq2/Adq1xrs5mGfxbEPXdjCQ=="/>
         </item>
     </channel>
 </rss>
