@@ -3,78 +3,29 @@
     <channel>
         <title>TV Library Viewer</title>
         <item>
-            <title>1.9.2</title>
-            <pubDate>Tue, 29 Dec 2026 12:11:16 -0700</pubDate>
-            <sparkle:version>109020040</sparkle:version>
-            <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
+            <title>1.9.3</title>
+            <pubDate>Tue, 29 Dec 2026 14:03:56 -0700</pubDate>
+            <sparkle:version>109030001</sparkle:version>
+            <sparkle:shortVersionString>1.9.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 29, 2026 · build 1.9.2.40</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.3 <span class="when">December 29, 2026 · build 1.9.3.1</span></h2>
     <ul>
-      <li><b>Special listing no longer holds up launch</b>: looking through the Special folders runs after
-        the app and sharing start. Each wait for a folder or the TV library stops after 8 seconds.
-        While listing runs, the Mac shows “Looking through the Special folders…”. If a drive does
-        not answer in time, the Mac says the listing failed and Special still shows the last
-        catalog. If the TV library folder does not answer, the Mac says the library could not be
-        read, and sharing still starts. Viewers of the shared library show the same Special status,
-        and the library error when the Mac reports it. Mac, iPad, iPhone, Apple TV, Vision Pro and
-        the web client. CarPlay has no Special view.</li>
-      <li><b>Several genres at once</b>: Control-click adds a genre in the sidebar, or takes it off
-        if it is already chosen. Click one genre, then Shift-click another, to choose every genre
-        from the first through the second. A plain click chooses that one genre. Several chosen
-        genres show titles in any of them. Mac, iPad, iPhone, Vision Pro and the web client.
-        On iPad, iPhone and Vision Pro, Control-click and Shift-click need a pointer and those
-        keys; a tap chooses one genre. Apple TV still chooses one genre at a time with the
-        remote.</li>
-      <li><b>Mac app listed under Video</b>: Finder Applications grouped by kind now lists TV Library
-        Viewer under Video, with the Apple TV app, instead of Other. Mac only.</li>
-      <li><b>Shared library sign-in</b>: on a Mac, clicking a shared library whose saved sign-in
-        is no longer accepted opens Connect to Shared Library so you can enter the account email
-        and password, as a click already does on iPad, iPhone, Apple TV and Vision Pro. Launch on
-        iPad, iPhone and Vision Pro now opens that sheet too, instead of stopping on No Library.
-        The Mac library server is unchanged.</li>
-      <li><b>Skip Intro when a season’s intro changes</b>: if later episodes no longer match the intro
-        learned from earlier ones, Skip Intro comes back for those episodes. Earlier episodes keep
-        the Skip Intro and Next Episode times already found. Matching runs on the Mac; Mac,
-        iPad/iPhone, Apple TV, Vision Pro and the web player all use the same markers.</li>
-      <li><b>Special folders</b>: the Mac watches the Special folders and adds new videos as they appear.
-        Settings › Storage can change the folder on each drive (default Videos/XYZZY), add extra
-        folders, restore the defaults, or rescan now. Changing the folders rescans at once. Other
-        devices pick up the catalog from the Mac; the browser reloads when the library stamp changes.
-        CarPlay has no Special view.</li>
-      <li><b>Sharing rides out a storage hiccup</b>: if the Mac's library drive briefly stops responding,
-        the app and the sharing server no longer freeze while waiting for it — they stay responsive and
-        pick the library back up once the drive answers. Mac only (the server host).</li>
-      <li><b>Pause keeps the sound off</b>: on some files with more than one audio track, pausing could
-        freeze the picture while the audio kept playing. Pausing now settles the frame so the sound stops
-        too. Mac, iPad/iPhone, Apple TV and Vision Pro; the web player is a different player and was not
-        affected.</li>
-      <li><b>Mac player bar</b>: after the player controls fade, the leftover gray pill or rounded glass bar
-        no longer stays over the picture, in a window or in full screen. The controls come back when you
-        move the pointer. Mac only; iPad/iPhone, Apple TV, Vision Pro and the web player do not use this
-        Mac HUD.</li>
-      <li><b>Web episode resume</b>: Continue and episode clicks in the browser seek and play again. The web
-        player had left Reduce Loud Sounds helpers private, so startVideo never reached play. Web only; Mac,
-        iPad/iPhone, Apple TV and Vision Pro were already fine.</li>
-      <li><b>Picture size after replace</b>: opening a movie, home video or Special detail re-reads the video’s
-        width×height from the current file and updates the library when a replaced file left the old size
-        stored. The Movies / Specials grids are unchanged. Mac, iPad/iPhone, Apple TV, Vision Pro and the web
-        client.</li>
-      <li><b>AirPlay</b>: on iPhone and iPad, the player's own AirPlay control sends the episode to an Apple TV
-        on the same network. It appears and fades with the transport controls. A streamed episode, including 3D,
-        is offered on this device's Wi-Fi so the Apple TV can fetch the video. On the Mac, AirPlay is in the title
-        bar and fades with the other player controls. Vision Pro still uses Mirror My View from Control Center.
-        The Apple TV app and the browser are unchanged.</li>
-      <li><b>Detail posters</b>: show, movie and Special detail heroes follow the same Artwork orientation as the
-        library tiles (wide, tall ~2:3, or Automatic) instead of a fixed 16:9 crop. Episode stills stay 16:9.
-        Mac, iPad/iPhone, Apple TV, Vision Pro and the web client.</li>
-      <li><b>Mac full screen</b>: after the player controls fade, the empty gray play bar no longer stays in the
-        lower part of the picture.</li>
-      <li><b>Web posters</b>: show tiles in the browser show their covers again. After 1.9.0.20 they asked for the
-        opening frame, which is often black while a title fades in. Timeline stills still start at the beginning.</li>
+      <li><b>Genre selection follows Apple’s conventions</b>: a plain click chooses one genre.
+        Several chosen genres show titles in any of them. On a Mac, Command-click adds a genre
+        or removes it, and click then Shift-click chooses the range. Control-click or a
+        right-click opens a menu with those same choices; Control-click no longer adds or
+        removes a genre. On iPad, iPhone and Vision Pro with a keyboard or pointer, Command
+        and Shift do the same. Touch and hold, a secondary click, or pinch and hold on Vision
+        Pro opens the menu. Holding Command by itself shows keyboard shortcuts. On Apple TV,
+        Select chooses one genre, hold Select opens the menu, and each chosen genre shows a
+        check. In the browser, Command-click adds or removes a genre on a Mac, iPad or iPhone;
+        Control-click does that on another computer. Help in every language covers these
+        gestures. Mac, iPad, iPhone, Apple TV, Vision Pro and the web client. CarPlay has no
+        genre view.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.40.zip" length="56897133" type="application/octet-stream" sparkle:edSignature="pJx2DKubLkPyU1ed89kahShKt1j0p/ujkkbJqtIAOqS0y4Ec82ME4hRDi+6stzeVklFf2C1YdAAIi7w8hbkoAA=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.3.1.zip" length="56992939" type="application/octet-stream" sparkle:edSignature="KjWGBJzSDK+tN8O5+HReZk6MLrXPs4dlKvEkVNSb4CWa+FIxfrbrrekzjB0tCldwvsxpAU6iNNLcXyWQQs9cCg=="/>
         </item>
     </channel>
 </rss>
