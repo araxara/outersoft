@@ -4,13 +4,21 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9.2</title>
-            <pubDate>Tue, 29 Dec 2026 09:45:22 -0700</pubDate>
-            <sparkle:version>109020037</sparkle:version>
+            <pubDate>Tue, 29 Dec 2026 12:11:16 -0700</pubDate>
+            <sparkle:version>109020040</sparkle:version>
             <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 29, 2026 · build 1.9.2.37</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 29, 2026 · build 1.9.2.40</span></h2>
     <ul>
+      <li><b>Special listing no longer holds up launch</b>: looking through the Special folders runs after
+        the app and sharing start. Each wait for a folder or the TV library stops after 8 seconds.
+        While listing runs, the Mac shows “Looking through the Special folders…”. If a drive does
+        not answer in time, the Mac says the listing failed and Special still shows the last
+        catalog. If the TV library folder does not answer, the Mac says the library could not be
+        read, and sharing still starts. Viewers of the shared library show the same Special status,
+        and the library error when the Mac reports it. Mac, iPad, iPhone, Apple TV, Vision Pro and
+        the web client. CarPlay has no Special view.</li>
       <li><b>Several genres at once</b>: Control-click adds a genre in the sidebar, or takes it off
         if it is already chosen. Click one genre, then Shift-click another, to choose every genre
         from the first through the second. A plain click chooses that one genre. Several chosen
@@ -66,7 +74,7 @@
         opening frame, which is often black while a title fades in. Timeline stills still start at the beginning.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.37.zip" length="56832042" type="application/octet-stream" sparkle:edSignature="md+s61x+sWYnew7rldw5DxW4Q8/0XCq9PJ4LwFFfvqJEffphxhpU7eb2wK6ANA6RTwEVFILm+dtzQV/cc+0JBA=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.40.zip" length="56897133" type="application/octet-stream" sparkle:edSignature="pJx2DKubLkPyU1ed89kahShKt1j0p/ujkkbJqtIAOqS0y4Ec82ME4hRDi+6stzeVklFf2C1YdAAIi7w8hbkoAA=="/>
         </item>
     </channel>
 </rss>
