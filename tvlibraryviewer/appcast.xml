@@ -4,13 +4,18 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9.2</title>
-            <pubDate>Mon, 28 Dec 2026 17:43:17 -0700</pubDate>
-            <sparkle:version>109020029</sparkle:version>
+            <pubDate>Tue, 29 Dec 2026 01:12:06 -0700</pubDate>
+            <sparkle:version>109020032</sparkle:version>
             <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 28, 2026 · build 1.9.2.29</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 29, 2026 · build 1.9.2.32</span></h2>
     <ul>
+      <li><b>Shared library sign-in</b>: on a Mac, clicking a shared library whose saved sign-in
+        is no longer accepted opens Connect to Shared Library so you can enter the account email
+        and password, as a click already does on iPad, iPhone, Apple TV and Vision Pro. Launch on
+        iPad, iPhone and Vision Pro now opens that sheet too, instead of stopping on No Library.
+        The Mac library server is unchanged.</li>
       <li><b>Skip Intro when a season’s intro changes</b>: if later episodes no longer match the intro
         learned from earlier ones, Skip Intro comes back for those episodes. Earlier episodes keep
         the Skip Intro and Next Episode times already found. Matching runs on the Mac; Mac,
@@ -52,7 +57,7 @@
         opening frame, which is often black while a title fades in. Timeline stills still start at the beginning.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.29.zip" length="56790441" type="application/octet-stream" sparkle:edSignature="vTqPwScZlhiYr5kSIMiUvmykOhrLLNAVEajBda90zFvGdJ1n7W7vfxmXgWhHzaTJTvtKddpYWqqGHecqhh0aAw=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.32.zip" length="56799541" type="application/octet-stream" sparkle:edSignature="fT4OdWROrJfRpQ9VQMUYCRuyJxXuoejXLYpD+IyvTWiNoupmhbH+JngTWiuGTLrkAneO2N2myUrM/dcOA8chBQ=="/>
         </item>
     </channel>
 </rss>
