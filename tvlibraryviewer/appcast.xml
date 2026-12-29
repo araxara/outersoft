@@ -4,13 +4,22 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9.2</title>
-            <pubDate>Tue, 29 Dec 2026 01:12:06 -0700</pubDate>
-            <sparkle:version>109020032</sparkle:version>
+            <pubDate>Tue, 29 Dec 2026 09:45:22 -0700</pubDate>
+            <sparkle:version>109020037</sparkle:version>
             <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 29, 2026 · build 1.9.2.32</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.2 <span class="when">December 29, 2026 · build 1.9.2.37</span></h2>
     <ul>
+      <li><b>Several genres at once</b>: Control-click adds a genre in the sidebar, or takes it off
+        if it is already chosen. Click one genre, then Shift-click another, to choose every genre
+        from the first through the second. A plain click chooses that one genre. Several chosen
+        genres show titles in any of them. Mac, iPad, iPhone, Vision Pro and the web client.
+        On iPad, iPhone and Vision Pro, Control-click and Shift-click need a pointer and those
+        keys; a tap chooses one genre. Apple TV still chooses one genre at a time with the
+        remote.</li>
+      <li><b>Mac app listed under Video</b>: Finder Applications grouped by kind now lists TV Library
+        Viewer under Video, with the Apple TV app, instead of Other. Mac only.</li>
       <li><b>Shared library sign-in</b>: on a Mac, clicking a shared library whose saved sign-in
         is no longer accepted opens Connect to Shared Library so you can enter the account email
         and password, as a click already does on iPad, iPhone, Apple TV and Vision Pro. Launch on
@@ -57,7 +66,7 @@
         opening frame, which is often black while a title fades in. Timeline stills still start at the beginning.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.32.zip" length="56799541" type="application/octet-stream" sparkle:edSignature="fT4OdWROrJfRpQ9VQMUYCRuyJxXuoejXLYpD+IyvTWiNoupmhbH+JngTWiuGTLrkAneO2N2myUrM/dcOA8chBQ=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.2.37.zip" length="56832042" type="application/octet-stream" sparkle:edSignature="md+s61x+sWYnew7rldw5DxW4Q8/0XCq9PJ4LwFFfvqJEffphxhpU7eb2wK6ANA6RTwEVFILm+dtzQV/cc+0JBA=="/>
         </item>
     </channel>
 </rss>
