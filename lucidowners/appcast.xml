@@ -4,11 +4,16 @@
         <title>LucidOwners</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Fri, 01 Jan 2027 09:36:12 -0700</pubDate>
-            <sparkle:version>20</sparkle:version>
+            <pubDate>Fri, 01 Jan 2027 11:28:07 -0700</pubDate>
+            <sparkle:version>21</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Version 1.0.0 <span class="when">build 20</span></h2>
+            <description><![CDATA[<h2>Version 1.0.0 <span class="when">build 21</span></h2>
+<ul>
+  <li><b>Accent color</b>: on the Mac, Multicolor now uses the same blue accent as the rest of the system.</li>
+  <li><b>Window position</b>: the Mac app reopens the forum window and Settings where you left them.</li>
+</ul>
+<h2>Version 1.0.0 <span class="when">build 20</span></h2>
 <ul>
   <li><b>Arabic interval labels</b>: the Mac check-interval slider now uses the Arabic plural forms for the number of minutes.</li>
 </ul>
@@ -36,7 +41,7 @@
   <li><b>New icon</b> on the Mac, iPhone and iPad.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/lucidowners/LucidOwners-1.0.0-20.zip" length="2062748" type="application/octet-stream" sparkle:edSignature="azSlykoZwFQK1DaTWdcEk0xtDN8IEDcmKTUR39py6txaHHRYvKZq35d2xkpOR7DXPtBi2ShXbCX0WJFfKG2TAg=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/lucidowners/LucidOwners-1.0.0-21.zip" length="2077642" type="application/octet-stream" sparkle:edSignature="1CDrRroZdrHmmNRMZsHOBf+VxaAz/SnadcrV8Bdqi5xXfrqH7yjR8LyfDciNztaei2A4j/evdYWxvpIG/npnCg=="/>
         </item>
     </channel>
 </rss>
