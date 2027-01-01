@@ -4,13 +4,16 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9.3</title>
-            <pubDate>Tue, 29 Dec 2026 14:03:56 -0700</pubDate>
-            <sparkle:version>109030001</sparkle:version>
+            <pubDate>Thu, 31 Dec 2026 20:25:56 -0700</pubDate>
+            <sparkle:version>109030004</sparkle:version>
             <sparkle:shortVersionString>1.9.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.3 <span class="when">December 29, 2026 · build 1.9.3.1</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.3 <span class="when">December 31, 2026 · build 1.9.3.4</span></h2>
     <ul>
+      <li><b>Up from a middle episode reaches Continue</b>: on a show page, Up from any episode,
+        including after the episode row has scrolled, lands on Continue, MORE, or ⋯. Apple TV
+        only. Mac, iPad, iPhone, Vision Pro and the web client list episodes vertically.</li>
       <li><b>Genre selection follows Apple’s conventions</b>: a plain click chooses one genre.
         Several chosen genres show titles in any of them. On a Mac, Command-click adds a genre
         or removes it, and click then Shift-click chooses the range. Control-click or a
@@ -25,7 +28,7 @@
         genre view.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.3.1.zip" length="56992939" type="application/octet-stream" sparkle:edSignature="KjWGBJzSDK+tN8O5+HReZk6MLrXPs4dlKvEkVNSb4CWa+FIxfrbrrekzjB0tCldwvsxpAU6iNNLcXyWQQs9cCg=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.3.4.zip" length="56992211" type="application/octet-stream" sparkle:edSignature="FnBVk/G5xfAnsGStYhocBG26nmqo4Z2WhVWkBufjdmNAczSAB1+oQiUXpCjMY6z6MPyIQhFgsUKIeYWGrnSRBA=="/>
         </item>
     </channel>
 </rss>
