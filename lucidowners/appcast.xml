@@ -4,11 +4,19 @@
         <title>LucidOwners</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sat, 26 Dec 2026 19:15:54 -0700</pubDate>
-            <sparkle:version>18</sparkle:version>
+            <pubDate>Fri, 01 Jan 2027 09:36:12 -0700</pubDate>
+            <sparkle:version>20</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Version 1.0.0 <span class="when">build 18</span></h2>
+            <description><![CDATA[<h2>Version 1.0.0 <span class="when">build 20</span></h2>
+<ul>
+  <li><b>Arabic interval labels</b>: the Mac check-interval slider now uses the Arabic plural forms for the number of minutes.</li>
+</ul>
+<h2>Version 1.0.0 <span class="when">build 19</span></h2>
+<ul>
+  <li><b>Check interval</b>: in the Mac's Forum alerts settings, a slider sets how often the Mac looks for new alerts, from 1 minute to 1 hour. The default is 5 minutes, and the choice is shared with your other Macs.</li>
+</ul>
+<h2>Version 1.0.0 <span class="when">build 18</span></h2>
 <ul>
   <li><b>Choose the language</b>: click or tap the globe next to the bell. On the Mac it's also in LucidOwners › Settings, and the app offers to reopen so its menus change too.</li>
   <li><b>Help is one click away</b>: the question mark next to the bell opens the guide on the Mac, iPhone and iPad.</li>
@@ -28,7 +36,7 @@
   <li><b>New icon</b> on the Mac, iPhone and iPad.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/lucidowners/LucidOwners-1.0.0-18.zip" length="2049196" type="application/octet-stream" sparkle:edSignature="pgnkSICmD0VoSd8w+ZZJe6Ek8+i0DXg1gRwzyCld5c9giNwAhzf0OheFMnAFdASq2/Adq1xrs5mGfxbEPXdjCQ=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/lucidowners/LucidOwners-1.0.0-20.zip" length="2062748" type="application/octet-stream" sparkle:edSignature="azSlykoZwFQK1DaTWdcEk0xtDN8IEDcmKTUR39py6txaHHRYvKZq35d2xkpOR7DXPtBi2ShXbCX0WJFfKG2TAg=="/>
         </item>
     </channel>
 </rss>
