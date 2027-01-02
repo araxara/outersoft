@@ -4,12 +4,18 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9.4</title>
-            <pubDate>Sat, 02 Jan 2027 11:51:01 -0700</pubDate>
-            <sparkle:version>109040015</sparkle:version>
+            <pubDate>Sat, 02 Jan 2027 13:13:15 -0700</pubDate>
+            <sparkle:version>109040017</sparkle:version>
             <sparkle:shortVersionString>1.9.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.4 <span class="when">January 2, 2027 · build 1.9.4.15</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.4 <span class="when">January 2, 2027 · build 1.9.4.17</span></h2>
+    <ul>
+      <li><b>Share link opens the right show</b>: a tap on a share link opens that show in the
+        window already on screen, and the poster updates to that show. Mac, iPad, iPhone,
+        Apple TV, and Vision Pro.</li>
+    </ul>
+    <h2>Version 1.9.4 <span class="when">January 2, 2027 · build 1.9.4.15</span></h2>
     <ul>
       <li><b>Share description as text</b>: a share sends the short link and the show description
         as text under it. Messages can still show the card from the link. Send the link again
@@ -32,7 +38,7 @@
         poster picture in the show folder is used the next time the poster is requested.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.4.15.zip" length="57103746" type="application/octet-stream" sparkle:edSignature="HD/CNJBt/MXj4Adz4a4YQe0Q8A11jaJ/maLY5xjTT9LTnewnbv/MdsQcF3i4s29g71d8Ya2b+wtIMnMCiC8dAw=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.4.17.zip" length="57105606" type="application/octet-stream" sparkle:edSignature="DEjAstskvtQT+uDw/5X6ssrFiFbgjjWwKfQApi8vl5csUOtZ8CyU9j3KkQ5V9KN0FgjNpPd7/ClLdZjAhmURDA=="/>
         </item>
     </channel>
 </rss>
