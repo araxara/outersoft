@@ -3,42 +3,23 @@
     <channel>
         <title>TV Library Viewer</title>
         <item>
-            <title>1.9.4</title>
-            <pubDate>Sat, 02 Jan 2027 13:34:44 -0700</pubDate>
-            <sparkle:version>109040018</sparkle:version>
-            <sparkle:shortVersionString>1.9.4</sparkle:shortVersionString>
+            <title>1.10.0</title>
+            <pubDate>Sat, 02 Jan 2027 14:39:15 -0700</pubDate>
+            <sparkle:version>110000001</sparkle:version>
+            <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.4 <span class="when">January 2, 2027 · build 1.9.4.18</span></h2>
+            <description><![CDATA[    <h2>Version 1.10.0 <span class="when">January 2, 2027 · build 1.10.0.1</span></h2>
     <ul>
-      <li><b>Share link opens the right show</b>: a tap on a share link opens that show in the
-        window already on screen, and the poster updates to that show. Mac, iPad, iPhone,
-        Apple TV, and Vision Pro.</li>
-    </ul>
-    <h2>Version 1.9.4 <span class="when">January 2, 2027 · build 1.9.4.15</span></h2>
-    <ul>
-      <li><b>Share description as text</b>: a share sends the short link and the show description
-        as text under it. Messages can still show the card from the link. Send the link again
-        after updating. Mac, iPad, iPhone, Vision Pro, and the web client. Apple TV has no share
-        sheet. An older share link still opens the show.</li>
-      <li><b>Open a share link in the app</b>: install this build so the Mac, iPad, iPhone, and
-        Vision Pro can claim tv.outersoft.com again. A tap on the short link can then open TV
-        Library on that show. A device without the app still gets the web card.</li>
-    </ul>
-    <h2>Version 1.9.4 <span class="when">January 2, 2027 · build 1.9.4.12</span></h2>
-    <ul>
-      <li><b>Share card in Messages</b>: the compact card can show the short description under the
-        poster and the show name. Send the link again after updating; a card already in a
-        conversation keeps the preview Messages saved.</li>
-      <li><b>Open a share link in the app</b>: a tap on the short link can open TV Library on that
-        show. If the app is signed out, sign in and the show opens. A device without the app still
-        gets the web card. The web page does not ask Safari to open the app by itself. Mac, iPad,
-        iPhone, Apple TV, and Vision Pro.</li>
-      <li><b>Show poster</b>: a show keeps its poster when a new episode is added. A replaced
-        poster picture in the show folder is used the next time the poster is requested.</li>
+      <li><b>Watch Later</b>: save shows to watch later. The sidebar item appears only after this
+        account has saved a show, and hides again when the list is empty. Add or remove a show
+        from its menu, on the list and on the show page, even while the item is hidden. The list
+        belongs to the signed-in account and is kept on the server, so the same shows appear on
+        every device signed in as that account. Mac, iPad, iPhone, Apple TV, Vision Pro, and the
+        web client. CarPlay has the same list as a tab while a show is saved.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.4.18.zip" length="57106301" type="application/octet-stream" sparkle:edSignature="eucH55mNR3ZrS4Uko8UY3tZ39g1FAB/Mvrx+nulTOBZfS27vXuS4s0NXLNreZAbrPseYci5DioUvg3o9h/arDw=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.10.0.1.zip" length="57165755" type="application/octet-stream" sparkle:edSignature="FOPaaR4f8qXSbpiOkMoK24V+aWBfi01zUhlx/P5MFaSiwBd3WETHxyRV50szuj2RyX9Sn3s6MC81LgbOXUzCBA=="/>
         </item>
     </channel>
 </rss>
