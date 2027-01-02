@@ -3,32 +3,22 @@
     <channel>
         <title>TV Library Viewer</title>
         <item>
-            <title>1.9.3</title>
-            <pubDate>Thu, 31 Dec 2026 20:25:56 -0700</pubDate>
-            <sparkle:version>109030004</sparkle:version>
-            <sparkle:shortVersionString>1.9.3</sparkle:shortVersionString>
+            <title>1.9.4</title>
+            <pubDate>Fri, 01 Jan 2027 19:35:00 -0700</pubDate>
+            <sparkle:version>109040001</sparkle:version>
+            <sparkle:shortVersionString>1.9.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.3 <span class="when">December 31, 2026 · build 1.9.3.4</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.4 <span class="when">January 1, 2027 · build 1.9.4.1</span></h2>
     <ul>
-      <li><b>Up from a middle episode reaches Continue</b>: on a show page, Up from any episode,
-        including after the episode row has scrolled, lands on Continue, MORE, or ⋯. Apple TV
-        only. Mac, iPad, iPhone, Vision Pro and the web client list episodes vertically.</li>
-      <li><b>Genre selection follows Apple’s conventions</b>: a plain click chooses one genre.
-        Several chosen genres show titles in any of them. On a Mac, Command-click adds a genre
-        or removes it, and click then Shift-click chooses the range. Control-click or a
-        right-click opens a menu with those same choices; Control-click no longer adds or
-        removes a genre. On iPad, iPhone and Vision Pro with a keyboard or pointer, Command
-        and Shift do the same. Touch and hold, a secondary click, or pinch and hold on Vision
-        Pro opens the menu. Holding Command by itself shows keyboard shortcuts. On Apple TV,
-        Select chooses one genre, hold Select opens the menu, and each chosen genre shows a
-        check. In the browser, Command-click adds or removes a genre on a Mac, iPad or iPhone;
-        Control-click does that on another computer. Help in every language covers these
-        gestures. Mac, iPad, iPhone, Apple TV, Vision Pro and the web client. CarPlay has no
-        genre view.</li>
+      <li><b>Share a show</b>: on a show page, Share sends the show’s description, its poster,
+        and a link that opens that show. The share sheet offers AirDrop, Mail, Messages, and
+        the other choices that device has. A link preview can show the description. The library
+        and the poster still need the password or an account. Mac, iPad, iPhone, Vision Pro and
+        the web client. Apple TV has no share sheet.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.3.4.zip" length="56992211" type="application/octet-stream" sparkle:edSignature="FnBVk/G5xfAnsGStYhocBG26nmqo4Z2WhVWkBufjdmNAczSAB1+oQiUXpCjMY6z6MPyIQhFgsUKIeYWGrnSRBA=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.4.1.zip" length="57047826" type="application/octet-stream" sparkle:edSignature="S2AuHofoClk17lGtp/4W/54BzBQRCf8zJ5Yo3rbAI36icLoQR/hli0uCveqZzP6aRR9meXAhVW0M6yef+mZ6Cw=="/>
         </item>
     </channel>
 </rss>
