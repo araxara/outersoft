@@ -4,12 +4,12 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9.4</title>
-            <pubDate>Sat, 02 Jan 2027 13:13:15 -0700</pubDate>
-            <sparkle:version>109040017</sparkle:version>
+            <pubDate>Sat, 02 Jan 2027 13:34:44 -0700</pubDate>
+            <sparkle:version>109040018</sparkle:version>
             <sparkle:shortVersionString>1.9.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.4 <span class="when">January 2, 2027 · build 1.9.4.17</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.4 <span class="when">January 2, 2027 · build 1.9.4.18</span></h2>
     <ul>
       <li><b>Share link opens the right show</b>: a tap on a share link opens that show in the
         window already on screen, and the poster updates to that show. Mac, iPad, iPhone,
@@ -38,7 +38,7 @@
         poster picture in the show folder is used the next time the poster is requested.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.4.17.zip" length="57105606" type="application/octet-stream" sparkle:edSignature="DEjAstskvtQT+uDw/5X6ssrFiFbgjjWwKfQApi8vl5csUOtZ8CyU9j3KkQ5V9KN0FgjNpPd7/ClLdZjAhmURDA=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.4.18.zip" length="57106301" type="application/octet-stream" sparkle:edSignature="eucH55mNR3ZrS4Uko8UY3tZ39g1FAB/Mvrx+nulTOBZfS27vXuS4s0NXLNreZAbrPseYci5DioUvg3o9h/arDw=="/>
         </item>
     </channel>
 </rss>
