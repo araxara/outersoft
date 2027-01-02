@@ -4,21 +4,25 @@
         <title>TV Library Viewer</title>
         <item>
             <title>1.9.4</title>
-            <pubDate>Fri, 01 Jan 2027 19:35:00 -0700</pubDate>
-            <sparkle:version>109040001</sparkle:version>
+            <pubDate>Fri, 01 Jan 2027 22:18:29 -0700</pubDate>
+            <sparkle:version>109040004</sparkle:version>
             <sparkle:shortVersionString>1.9.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[    <h2>Version 1.9.4 <span class="when">January 1, 2027 · build 1.9.4.1</span></h2>
+            <description><![CDATA[    <h2>Version 1.9.4 <span class="when">January 1, 2027 · build 1.9.4.4</span></h2>
     <ul>
-      <li><b>Share a show</b>: on a show page, Share sends the show’s description, its poster,
-        and a link that opens that show. The share sheet offers AirDrop, Mail, Messages, and
-        the other choices that device has. A link preview can show the description. The library
-        and the poster still need the password or an account. Mac, iPad, iPhone, Vision Pro and
-        the web client. Apple TV has no share sheet.</li>
+      <li><b>Share a show</b>: on a show page, Share sends the show’s description, a link that
+        opens that show, and its poster. The show list’s menu shows Share and sends the same
+        share. The share sheet offers AirDrop, Mail, Messages, and the other choices that device
+        has. A link preview can show the description. Opening the link goes to that show’s page,
+        in the app when the app is installed, or on the web client’s show page otherwise. If the
+        library asks you to sign in, the show page opens after that, not the library home. The
+        library and the poster still need the password or an account. Mac, iPad, iPhone, Vision
+        Pro and the web client. Apple TV has no share sheet. A link can still open the show on
+        Apple TV.</li>
     </ul>
 ]]></description>
-            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.4.1.zip" length="57047826" type="application/octet-stream" sparkle:edSignature="S2AuHofoClk17lGtp/4W/54BzBQRCf8zJ5Yo3rbAI36icLoQR/hli0uCveqZzP6aRR9meXAhVW0M6yef+mZ6Cw=="/>
+            <enclosure url="https://github.com/araxara/TVLibraryViewer-releases/releases/download/mac/TVLibraryViewer-1.9.4.4.zip" length="57063176" type="application/octet-stream" sparkle:edSignature="6wpdoPmQZgo/U+O4TRUKtdQ1HO+u5E/aHi210jnOKE9ceQjkZP7w3lLlceTfMAtLsfwc+XRcFLQNGLttLiS+AA=="/>
         </item>
     </channel>
 </rss>
